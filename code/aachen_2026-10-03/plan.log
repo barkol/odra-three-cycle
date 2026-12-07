@@ -1,0 +1,28 @@
+patches found: 14 (m=6):
+   [75, 74, 73, 72, 59, 55]
+   [81, 80, 82, 83, 84, 85]
+   [104, 105, 117, 106, 107, 97]
+   [93, 94, 95, 99, 92, 91]
+   [139, 155, 154, 135, 153, 152]
+   [26, 27, 25, 37, 24, 17]
+   [68, 69, 70, 78, 67, 66]
+   [12, 13, 14, 15, 11, 10]
+   [40, 41, 42, 43, 56, 63]
+   [100, 101, 116, 121, 122, 123]
+   [50, 49, 38, 29, 48, 47]
+   [2, 1, 3, 4, 5, 6]
+   [128, 127, 126, 129, 118, 109]
+   [35, 34, 33, 32, 39, 53]
+assigned [('T05', 0, [75, 74, 73, 72, 59, 55]), ('T05', 1, [81, 80, 82, 83, 84, 85]), ('T05', 2, [104, 105, 117, 106, 107, 97]), ('C05', 0, [93, 94, 95, 99, 92, 91]), ('C05', 1, [139, 155, 154, 135, 153, 152]), ('C05', 2, [26, 27, 25, 37, 24, 17]), ('C05', 3, [68, 69, 70, 78, 67, 66]), ('C05', 4, [12, 13, 14, 15, 11, 10]), ('C05', 5, [40, 41, 42, 43, 56, 63]), ('C05', 6, [100, 101, 116, 121, 122, 123]), ('C05', 7, [50, 49, 38, 29, 48, 47]), ('T015', 0, [2, 1, 3, 4, 5, 6]), ('T015', 1, [128, 127, 126, 129, 118, 109]), ('T030', 0, [35, 34, 33, 32, 39, 53])]
+compiled 252 circuits in 7s; CZ per circuit min/mean/max 31/31.0/31
+simulated in 83s
+longest circuit 6672 ns; per shot incl. rep_delay 257 us
+  shots 250: QPU time 26.3 s (342 circuits, 2 jobs x 2.2 s overhead)
+  shots 300: QPU time 30.7 s (342 circuits, 2 jobs x 2.2 s overhead)
+  shots 350: QPU time 35.1 s (342 circuits, 2 jobs x 2.2 s overhead)
+  shots 400: QPU time 39.5 s (342 circuits, 2 jobs x 2.2 s overhead)
+  shots 500: QPU time 48.3 s (342 circuits, 2 jobs x 2.2 s overhead)
+T05 (dt 0.5, 3 replicas): pooled 3-cycle (1, 2, 0) boot {'identity': 0.0, 'transposition': 0.0, '3-cycle': 1.0, 'failed': 0.0} | per-patch [('3-cycle', 1.0), ('3-cycle', 0.97), ('3-cycle', 0.99)]
+C05 (dt 0.5, 8 replicas): pooled identity (0, 1, 2) boot {'identity': 0.9966666666666667, 'transposition': 0.0033333333333333335, '3-cycle': 0.0, 'failed': 0.0} | per-patch [('identity', 0.59), ('identity', 0.76), ('identity', 0.55), ('identity', 0.53), ('identity', 0.61), ('identity', 0.69), ('identity', 0.6), ('identity', 0.58)]
+T015 (dt 0.15, 2 replicas): pooled 3-cycle (1, 2, 0) boot {'identity': 0.07, 'transposition': 0.25333333333333335, '3-cycle': 0.6766666666666666, 'failed': 0.0} | per-patch [('transposition', 0.34), ('transposition', 0.38)]
+T030 (dt 0.3, 1 replicas): pooled transposition (0, 2, 1) boot {'identity': 0.23666666666666666, 'transposition': 0.5066666666666667, '3-cycle': 0.25666666666666665, 'failed': 0.0} | per-patch [('transposition', 0.27)]

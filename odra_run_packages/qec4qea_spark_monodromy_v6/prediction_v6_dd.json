@@ -1,0 +1,309 @@
+{
+ "shots": 15000,
+ "n_boot": 300,
+ "T1_us": 16.34,
+ "T2_ramsey_us": 4.41,
+ "note": "DD = XX echo centred in idle windows; delays use T2=rho*T2_ramsey in the DD arms",
+ "results": [
+  {
+   "kind": "target",
+   "dt": 0.5,
+   "dd": "off",
+   "rho": null,
+   "x_pulses_mean": 0.0,
+   "type": "3-cycle",
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "boot": {
+    "identity": 0.0,
+    "transposition": 0.0,
+    "3-cycle": 1.0,
+    "failed": 0.0
+   },
+   "scale": 0.1609204291403881
+  },
+  {
+   "kind": "target",
+   "dt": 0.5,
+   "dd": "on",
+   "rho": 1.0,
+   "x_pulses_mean": 26.0,
+   "type": "3-cycle",
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "boot": {
+    "identity": 0.0,
+    "transposition": 0.0,
+    "3-cycle": 1.0,
+    "failed": 0.0
+   },
+   "scale": 0.17289929323740658
+  },
+  {
+   "kind": "target",
+   "dt": 0.5,
+   "dd": "on",
+   "rho": 1.5,
+   "x_pulses_mean": 26.0,
+   "type": "3-cycle",
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "boot": {
+    "identity": 0.0,
+    "transposition": 0.0,
+    "3-cycle": 1.0,
+    "failed": 0.0
+   },
+   "scale": 0.19926279543382858
+  },
+  {
+   "kind": "target",
+   "dt": 0.5,
+   "dd": "on",
+   "rho": 2.0,
+   "x_pulses_mean": 26.0,
+   "type": "3-cycle",
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "boot": {
+    "identity": 0.0,
+    "transposition": 0.0,
+    "3-cycle": 1.0,
+    "failed": 0.0
+   },
+   "scale": 0.21478774869538078
+  },
+  {
+   "kind": "target",
+   "dt": 0.5,
+   "dd": "on",
+   "rho": 3.0,
+   "x_pulses_mean": 26.0,
+   "type": "3-cycle",
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "boot": {
+    "identity": 0.0,
+    "transposition": 0.0,
+    "3-cycle": 1.0,
+    "failed": 0.0
+   },
+   "scale": 0.22953219525565238
+  },
+  {
+   "kind": "control",
+   "dt": 0.5,
+   "dd": "off",
+   "rho": null,
+   "x_pulses_mean": 0.0,
+   "type": "identity",
+   "perm": [
+    0,
+    1,
+    2
+   ],
+   "boot": {
+    "identity": 1.0,
+    "transposition": 0.0,
+    "3-cycle": 0.0,
+    "failed": 0.0
+   },
+   "scale": 0.14552197595094138
+  },
+  {
+   "kind": "control",
+   "dt": 0.5,
+   "dd": "on",
+   "rho": 1.0,
+   "x_pulses_mean": 26.0,
+   "type": "identity",
+   "perm": [
+    0,
+    1,
+    2
+   ],
+   "boot": {
+    "identity": 1.0,
+    "transposition": 0.0,
+    "3-cycle": 0.0,
+    "failed": 0.0
+   },
+   "scale": 0.153923075938411
+  },
+  {
+   "kind": "control",
+   "dt": 0.5,
+   "dd": "on",
+   "rho": 1.5,
+   "x_pulses_mean": 26.0,
+   "type": "identity",
+   "perm": [
+    0,
+    1,
+    2
+   ],
+   "boot": {
+    "identity": 1.0,
+    "transposition": 0.0,
+    "3-cycle": 0.0,
+    "failed": 0.0
+   },
+   "scale": 0.18100460152889708
+  },
+  {
+   "kind": "control",
+   "dt": 0.5,
+   "dd": "on",
+   "rho": 2.0,
+   "x_pulses_mean": 26.0,
+   "type": "identity",
+   "perm": [
+    0,
+    1,
+    2
+   ],
+   "boot": {
+    "identity": 1.0,
+    "transposition": 0.0,
+    "3-cycle": 0.0,
+    "failed": 0.0
+   },
+   "scale": 0.19634210772230337
+  },
+  {
+   "kind": "control",
+   "dt": 0.5,
+   "dd": "on",
+   "rho": 3.0,
+   "x_pulses_mean": 26.0,
+   "type": "identity",
+   "perm": [
+    0,
+    1,
+    2
+   ],
+   "boot": {
+    "identity": 1.0,
+    "transposition": 0.0,
+    "3-cycle": 0.0,
+    "failed": 0.0
+   },
+   "scale": 0.21414899726540537
+  },
+  {
+   "kind": "target",
+   "dt": 0.15,
+   "dd": "off",
+   "rho": null,
+   "x_pulses_mean": 0.0,
+   "type": "identity",
+   "perm": [
+    0,
+    1,
+    2
+   ],
+   "boot": {
+    "identity": 0.5,
+    "transposition": 0.4066666666666667,
+    "3-cycle": 0.09333333333333334,
+    "failed": 0.0
+   },
+   "scale": 0.16967802757027198
+  },
+  {
+   "kind": "target",
+   "dt": 0.15,
+   "dd": "on",
+   "rho": 1.0,
+   "x_pulses_mean": 26.0,
+   "type": "transposition",
+   "perm": [
+    1,
+    0,
+    2
+   ],
+   "boot": {
+    "identity": 0.14666666666666667,
+    "transposition": 0.5133333333333333,
+    "3-cycle": 0.34,
+    "failed": 0.0
+   },
+   "scale": 0.16512132910954083
+  },
+  {
+   "kind": "target",
+   "dt": 0.15,
+   "dd": "on",
+   "rho": 1.5,
+   "x_pulses_mean": 26.0,
+   "type": "3-cycle",
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "boot": {
+    "identity": 0.023333333333333334,
+    "transposition": 0.30333333333333334,
+    "3-cycle": 0.6733333333333333,
+    "failed": 0.0
+   },
+   "scale": 0.19341030880207133
+  },
+  {
+   "kind": "target",
+   "dt": 0.15,
+   "dd": "on",
+   "rho": 2.0,
+   "x_pulses_mean": 26.0,
+   "type": "3-cycle",
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "boot": {
+    "identity": 0.0033333333333333335,
+    "transposition": 0.21,
+    "3-cycle": 0.7866666666666666,
+    "failed": 0.0
+   },
+   "scale": 0.2106316130248357
+  },
+  {
+   "kind": "target",
+   "dt": 0.15,
+   "dd": "on",
+   "rho": 3.0,
+   "x_pulses_mean": 26.0,
+   "type": "3-cycle",
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "boot": {
+    "identity": 0.0,
+    "transposition": 0.09333333333333334,
+    "3-cycle": 0.9066666666666666,
+    "failed": 0.0
+   },
+   "scale": 0.2288772888749776
+  }
+ ]
+}

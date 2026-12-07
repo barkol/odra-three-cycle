@@ -1,0 +1,38 @@
+{
+ "run1_patch8": {
+  "ancilla4_physical": 41,
+  "qubits": [
+   40,
+   41,
+   42,
+   43,
+   56,
+   63
+  ]
+ },
+ "run1_patch12": {
+  "ancilla4_physical": 127,
+  "qubits": [
+   128,
+   127,
+   126,
+   129,
+   118,
+   109
+  ]
+ },
+ "run2_patch10_degraded": {
+  "ancilla4_physical": 2,
+  "anc4_marginal": 0.42,
+  "scale": 0.41,
+  "qubits": [
+   2,
+   1,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "note": "logical ancilla 4 (clbit 4) mapped to physical qubit by the seeded compilation (code/layout_check.py)"
+}

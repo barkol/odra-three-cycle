@@ -1,0 +1,623 @@
+{
+ "odra_t05": {
+  "tag": "odra_v5/target:dt=0.5",
+  "kind": "target",
+  "perm_ideal": [
+   1,
+   2,
+   0
+  ],
+  "perm_meas_closure": [
+   1,
+   2,
+   0
+  ],
+  "perm_reported": [
+   1,
+   2,
+   0
+  ],
+  "P_want": 1.0,
+  "type": "3-cycle",
+  "scale": 0.3063411646019581
+ },
+ "odra_c05": {
+  "tag": "odra_v5/control:dt=0.5",
+  "kind": "control",
+  "perm_ideal": [
+   0,
+   1,
+   2
+  ],
+  "perm_meas_closure": [
+   0,
+   1,
+   2
+  ],
+  "perm_reported": [
+   0,
+   1,
+   2
+  ],
+  "P_want": 1.0,
+  "type": "identity",
+  "scale": 0.2834754635293121
+ },
+ "odra_t015": {
+  "tag": "odra_v5/target:dt=0.15",
+  "kind": "target",
+  "perm_ideal": [
+   1,
+   2,
+   0
+  ],
+  "perm_meas_closure": [
+   2,
+   1,
+   0
+  ],
+  "perm_reported": [
+   2,
+   1,
+   0
+  ],
+  "P_want": 0.046,
+  "type": "transposition",
+  "scale": 0.31465927651582015
+ },
+ "aachen_t05": {
+  "tag": "aachen/T05",
+  "kind": "target",
+  "perm_ideal": [
+   1,
+   2,
+   0
+  ],
+  "perm_meas_closure": [
+   1,
+   2,
+   0
+  ],
+  "perm_reported": [
+   1,
+   2,
+   0
+  ],
+  "P_want": 1.0,
+  "type": "3-cycle",
+  "scale": 0.858111016333986
+ },
+ "aachen_c05": {
+  "tag": "aachen/C05",
+  "kind": "control",
+  "perm_ideal": [
+   0,
+   1,
+   2
+  ],
+  "perm_meas_closure": [
+   0,
+   1,
+   2
+  ],
+  "perm_reported": [
+   0,
+   1,
+   2
+  ],
+  "P_want": 0.962,
+  "type": "identity",
+  "scale": 0.6723555659769666
+ },
+ "v7_b0.2": {
+  "perm": [
+   2,
+   0,
+   1
+  ],
+  "type": [
+   3
+  ]
+ },
+ "v7_b1.4": {
+  "perm": [
+   1,
+   0,
+   2
+  ],
+  "type": [
+   2,
+   1
+  ]
+ },
+ "run1": [
+  {
+   "cfg": "T05",
+   "kind": "target",
+   "dt": 0.5,
+   "qubits": [
+    75,
+    74,
+    73,
+    72,
+    59,
+    55
+   ],
+   "type": "3-cycle",
+   "P": 0.95,
+   "ok": true,
+   "faulty": false
+  },
+  {
+   "cfg": "T05",
+   "kind": "target",
+   "dt": 0.5,
+   "qubits": [
+    81,
+    80,
+    82,
+    83,
+    84,
+    85
+   ],
+   "type": "3-cycle",
+   "P": 0.915,
+   "ok": true,
+   "faulty": false
+  },
+  {
+   "cfg": "T05",
+   "kind": "target",
+   "dt": 0.5,
+   "qubits": [
+    104,
+    105,
+    117,
+    106,
+    107,
+    97
+   ],
+   "type": "3-cycle",
+   "P": 0.96,
+   "ok": true,
+   "faulty": false
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    93,
+    94,
+    95,
+    99,
+    92,
+    91
+   ],
+   "type": "identity",
+   "P": 0.54,
+   "ok": true,
+   "faulty": false
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    139,
+    155,
+    154,
+    135,
+    153,
+    152
+   ],
+   "type": "transposition",
+   "P": 0.26,
+   "ok": false,
+   "faulty": false
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    26,
+    27,
+    25,
+    37,
+    24,
+    17
+   ],
+   "type": "identity",
+   "P": 0.55,
+   "ok": true,
+   "faulty": false
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    68,
+    69,
+    70,
+    78,
+    67,
+    66
+   ],
+   "type": "identity",
+   "P": 0.4,
+   "ok": true,
+   "faulty": false
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    12,
+    13,
+    14,
+    15,
+    11,
+    10
+   ],
+   "type": "identity",
+   "P": 0.83,
+   "ok": true,
+   "faulty": false
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    40,
+    41,
+    42,
+    43,
+    56,
+    63
+   ],
+   "type": "3-cycle",
+   "P": 0.18,
+   "ok": false,
+   "faulty": true
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    100,
+    101,
+    116,
+    121,
+    122,
+    123
+   ],
+   "type": "transposition",
+   "P": 0.525,
+   "ok": false,
+   "faulty": false
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    50,
+    49,
+    38,
+    29,
+    48,
+    47
+   ],
+   "type": "transposition",
+   "P": 0.295,
+   "ok": false,
+   "faulty": false
+  },
+  {
+   "cfg": "T015",
+   "kind": "target",
+   "dt": 0.15,
+   "qubits": [
+    2,
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "type": "transposition",
+   "P": 0.29,
+   "ok": false,
+   "faulty": false
+  },
+  {
+   "cfg": "T015",
+   "kind": "target",
+   "dt": 0.15,
+   "qubits": [
+    128,
+    127,
+    126,
+    129,
+    118,
+    109
+   ],
+   "type": "identity",
+   "P": 0.315,
+   "ok": false,
+   "faulty": true
+  },
+  {
+   "cfg": "T030",
+   "kind": "target",
+   "dt": 0.3,
+   "qubits": [
+    35,
+    34,
+    33,
+    32,
+    39,
+    53
+   ],
+   "type": "3-cycle",
+   "P": 0.54,
+   "ok": true,
+   "faulty": false
+  }
+ ],
+ "run2": [
+  {
+   "cfg": "T05",
+   "kind": "target",
+   "dt": 0.5,
+   "qubits": [
+    75,
+    74,
+    73,
+    72,
+    59,
+    55
+   ],
+   "type": "3-cycle",
+   "P": 0.74,
+   "ok": true,
+   "faulty": false,
+   "anc4": 0.10798611111111112,
+   "boot_mode": "3-cycle"
+  },
+  {
+   "cfg": "T05",
+   "kind": "target",
+   "dt": 0.5,
+   "qubits": [
+    81,
+    80,
+    82,
+    83,
+    84,
+    85
+   ],
+   "type": "3-cycle",
+   "P": 0.8,
+   "ok": true,
+   "faulty": false,
+   "anc4": 0.10694444444444445,
+   "boot_mode": "3-cycle"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    104,
+    105,
+    117,
+    106,
+    107,
+    97
+   ],
+   "type": "identity",
+   "P": 0.565,
+   "ok": true,
+   "faulty": false,
+   "anc4": 0.10034722222222223,
+   "boot_mode": "identity"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    93,
+    94,
+    95,
+    99,
+    92,
+    91
+   ],
+   "type": "identity",
+   "P": 0.485,
+   "ok": true,
+   "faulty": false,
+   "anc4": 0.09756944444444443,
+   "boot_mode": "identity"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    139,
+    155,
+    154,
+    135,
+    153,
+    152
+   ],
+   "type": "identity",
+   "P": 0.33,
+   "ok": true,
+   "faulty": false,
+   "anc4": 0.10451388888888888,
+   "boot_mode": "transposition"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    26,
+    27,
+    25,
+    37,
+    24,
+    17
+   ],
+   "type": "identity",
+   "P": 0.535,
+   "ok": true,
+   "faulty": false,
+   "anc4": 0.09930555555555556,
+   "boot_mode": "identity"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    68,
+    69,
+    70,
+    78,
+    67,
+    66
+   ],
+   "type": "identity",
+   "P": 0.545,
+   "ok": true,
+   "faulty": false,
+   "anc4": 0.14583333333333331,
+   "boot_mode": "identity"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    12,
+    13,
+    14,
+    15,
+    11,
+    10
+   ],
+   "type": "identity",
+   "P": 0.7,
+   "ok": true,
+   "faulty": false,
+   "anc4": 0.18159722222222222,
+   "boot_mode": "identity"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    100,
+    101,
+    116,
+    121,
+    122,
+    123
+   ],
+   "type": "identity",
+   "P": 0.475,
+   "ok": true,
+   "faulty": false,
+   "anc4": 0.12083333333333332,
+   "boot_mode": "identity"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    50,
+    49,
+    38,
+    29,
+    48,
+    47
+   ],
+   "type": "3-cycle",
+   "P": 0.23,
+   "ok": false,
+   "faulty": false,
+   "anc4": 0.13159722222222223,
+   "boot_mode": "transposition"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    2,
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "type": "transposition",
+   "P": 0.395,
+   "ok": false,
+   "faulty": false,
+   "anc4": 0.42256944444444444,
+   "boot_mode": "transposition"
+  },
+  {
+   "cfg": "C05",
+   "kind": "control",
+   "dt": 0.5,
+   "qubits": [
+    35,
+    34,
+    33,
+    32,
+    39,
+    53
+   ],
+   "type": "transposition",
+   "P": 0.215,
+   "ok": false,
+   "faulty": false,
+   "anc4": 0.1451388888888889,
+   "boot_mode": "transposition"
+  },
+  {
+   "cfg": "T015",
+   "kind": "target",
+   "dt": 0.15,
+   "qubits": [
+    137,
+    147,
+    148,
+    149,
+    146,
+    145
+   ],
+   "type": "transposition",
+   "P": 0.115,
+   "ok": false,
+   "faulty": false,
+   "anc4": 0.0,
+   "boot_mode": "transposition"
+  }
+ ],
+ "run2_reused_patches": 12
+}

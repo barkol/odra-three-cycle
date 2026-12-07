@@ -1,0 +1,26 @@
+@@V7 b=0.2 dd=off rho=None: want 3-cycle (expected step/continuous ('3-cycle', '3-cycle')) class 3-cycle P(want) 0.85 scale 0.159 CZ 41 pulses 0.0 | corrected P(want) 0.96
+@@V7 b=0.2 dd=on rho=1.0: want 3-cycle (expected step/continuous ('3-cycle', '3-cycle')) class 3-cycle P(want) 0.93 scale 0.149 CZ 41 pulses 32.0 | corrected P(want) 0.86
+@@V7 b=0.2 dd=on rho=1.5: want 3-cycle (expected step/continuous ('3-cycle', '3-cycle')) class 3-cycle P(want) 1.00 scale 0.171 CZ 41 pulses 32.0 | corrected P(want) 1.00
+@@V7 b=0.2 dd=on rho=2.0: want 3-cycle (expected step/continuous ('3-cycle', '3-cycle')) class 3-cycle P(want) 1.00 scale 0.185 CZ 41 pulses 32.0 | corrected P(want) 1.00
+@@V7 b=0.2 dd=on rho=3.0: want 3-cycle (expected step/continuous ('3-cycle', '3-cycle')) class 3-cycle P(want) 1.00 scale 0.198 CZ 41 pulses 32.0 | corrected P(want) 1.00
+@@V7 b=1.0 dd=off rho=None: want transposition (expected step/continuous ('transposition', '3-cycle')) class transposition P(want) 0.58 scale 0.152 CZ 41 pulses 0.0
+@@V7 b=1.0 dd=on rho=1.0: want transposition (expected step/continuous ('transposition', '3-cycle')) class transposition P(want) 0.59 scale 0.155 CZ 41 pulses 32.0
+@@V7 b=1.0 dd=on rho=1.5: want transposition (expected step/continuous ('transposition', '3-cycle')) class transposition P(want) 0.71 scale 0.179 CZ 41 pulses 32.0
+@@V7 b=1.0 dd=on rho=2.0: want transposition (expected step/continuous ('transposition', '3-cycle')) class transposition P(want) 0.62 scale 0.191 CZ 41 pulses 32.0
+@@V7 b=1.0 dd=on rho=3.0: want transposition (expected step/continuous ('transposition', '3-cycle')) class transposition P(want) 0.65 scale 0.206 CZ 41 pulses 32.0
+@@V7 b=1.2 dd=off rho=None: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.66 scale 0.157 CZ 41 pulses 0.0
+@@V7 b=1.2 dd=on rho=1.0: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.82 scale 0.151 CZ 41 pulses 32.0
+@@V7 b=1.2 dd=on rho=1.5: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.87 scale 0.175 CZ 41 pulses 32.0
+@@V7 b=1.2 dd=on rho=2.0: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.92 scale 0.188 CZ 41 pulses 32.0
+@@V7 b=1.2 dd=on rho=3.0: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.97 scale 0.203 CZ 41 pulses 32.0
+@@V7 b=1.4 dd=off rho=None: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.62 scale 0.173 CZ 41 pulses 0.0
+@@V7 b=1.4 dd=on rho=1.0: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.91 scale 0.159 CZ 41 pulses 32.0
+@@V7 b=1.4 dd=on rho=1.5: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.94 scale 0.184 CZ 41 pulses 32.0
+@@V7 b=1.4 dd=on rho=2.0: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.96 scale 0.195 CZ 41 pulses 32.0
+@@V7 b=1.4 dd=on rho=3.0: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 1.00 scale 0.210 CZ 41 pulses 32.0
+@@V7 b=2.0 dd=off rho=None: want transposition (expected step/continuous ('transposition', 'transposition')) class identity P(want) 0.08 scale 0.158 CZ 41 pulses 0.0
+@@V7 b=2.0 dd=on rho=1.0: want transposition (expected step/continuous ('transposition', 'transposition')) class identity P(want) 0.40 scale 0.160 CZ 41 pulses 32.0
+@@V7 b=2.0 dd=on rho=1.5: want transposition (expected step/continuous ('transposition', 'transposition')) class identity P(want) 0.51 scale 0.184 CZ 41 pulses 32.0
+@@V7 b=2.0 dd=on rho=2.0: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.60 scale 0.196 CZ 41 pulses 32.0
+@@V7 b=2.0 dd=on rho=3.0: want transposition (expected step/continuous ('transposition', 'transposition')) class transposition P(want) 0.51 scale 0.210 CZ 41 pulses 32.0
+done in 336 s

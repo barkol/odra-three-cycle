@@ -1,0 +1,4 @@
+@@PRED T05 0.5 3 pooled correct 1.0, +boot>=.95 1.0, single-patch correct 1.00, mean pooled boot 1.00
+@@PRED C05 0.5 8 pooled correct 1.0, +boot>=.95 0.9, single-patch correct 0.80, mean pooled boot 0.99
+@@PRED T015 0.15 2 pooled correct 1.0, +boot>=.95 0.0, single-patch correct 0.55, mean pooled boot 0.56
+@@PRED T030 0.3 1 pooled correct 0.2, +boot>=.95 0.0, single-patch correct 0.20, mean pooled boot 0.30

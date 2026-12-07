@@ -1,0 +1,41 @@
+v6:target:dd=on        class transposition (ckpt transposition), s=0.142 (ckpt 0.134), common Re -3.475 Im +0.379, mode Re [-0.239 -0.274  0.513], mode Im [-1.736  1.836 -0.099], coupling |r| 2.07 phase 0.90, gap 1.074
+v6:target:dd=off       class 3-cycle       (ckpt 3-cycle), s=0.291 (ckpt 0.272), common Re -2.196 Im +0.159, mode Re [ 0.05 -0.25  0.2 ], mode Im [-0.593  1.227 -0.634], coupling |r| 1.28 phase 0.53, gap 0.767
+v6:control:dd=on       class identity      (ckpt identity), s=0.224 (ckpt 0.194), common Re -3.968 Im +0.710, mode Re [-0.056 -0.813  0.869], mode Im [-0.14   0.693 -0.553], coupling |r| 2.85 phase 0.99, gap 2.190
+v6:control:dd=off      class identity      (ckpt identity), s=0.278 (ckpt 0.259), common Re -2.426 Im +0.252, mode Re [-0.479  0.063  0.416], mode Im [-0.352  0.807 -0.455], coupling |r| 1.24 phase 0.92, gap 1.343
+v7:b=1.4:dd=on         class identity      (ckpt identity), s=0.179 (ckpt 0.179), common Re -3.190 Im -0.567, mode Re [-1.225  0.674  0.551], mode Im [-0.711 -0.528  1.239], coupling |r| 1.24 phase 1.00, gap 0.649
+v7:b=1.4:dd=off        class identity      (ckpt identity), s=0.235 (ckpt 0.235), common Re -3.086 Im +0.761, mode Re [-1.614  1.232  0.381], mode Im [ 0.96  -0.687 -0.273], coupling |r| 1.18 phase 0.97, gap 1.654
+v7:b=0.2:dd=on         class 3-cycle       (ckpt 3-cycle), s=0.235 (ckpt 0.235), common Re -2.680 Im -0.441, mode Re [-0.236  0.159  0.077], mode Im [-0.315 -0.546  0.861], coupling |r| 1.23 phase 0.79, gap 0.928
+v7:b=0.2:dd=off        class identity      (ckpt transposition), s=0.290 (ckpt 0.290), common Re -2.540 Im +0.082, mode Re [-0.913  0.789  0.124], mode Im [-0.128  0.205 -0.077], coupling |r| 1.31 phase 0.59, gap 0.898
+C v6:target:dd=on | correction - from -                   point transposition P(3-cycle)=0.174  {'identity': 0.006, 'transposition': 0.82, '3-cycle': 0.174, 'failed': 0.0}
+C v6:target:dd=on | correction Re from v6:target:dd=on    point transposition P(3-cycle)=0.094  {'identity': 0.316, 'transposition': 0.59, '3-cycle': 0.094, 'failed': 0.0}
+C v6:target:dd=on | correction Im from v6:target:dd=on    point transposition P(3-cycle)=0.000  {'identity': 0.676, 'transposition': 0.324, '3-cycle': 0.0, 'failed': 0.0}
+C v6:target:dd=on | correction both from v6:target:dd=on  point identity      P(3-cycle)=0.000  {'identity': 0.716, 'transposition': 0.284, '3-cycle': 0.0, 'failed': 0.0}
+C v6:target:dd=on | correction Re from v6:control:dd=on   point 3-cycle       P(3-cycle)=0.158  {'identity': 0.33, 'transposition': 0.512, '3-cycle': 0.158, 'failed': 0.0}
+C v6:target:dd=on | correction Im from v6:control:dd=on   point transposition P(3-cycle)=0.074  {'identity': 0.104, 'transposition': 0.822, '3-cycle': 0.074, 'failed': 0.0}
+C v6:target:dd=on | correction both from v6:control:dd=on point transposition P(3-cycle)=0.240  {'identity': 0.23, 'transposition': 0.53, '3-cycle': 0.24, 'failed': 0.0}
+C v6:control:dd=on | correction - from -                  point identity      P(identity)=1.000  {'identity': 1.0, 'transposition': 0.0, '3-cycle': 0.0, 'failed': 0.0}
+C v7:b=0.2:dd=on | correction - from -                    point 3-cycle       P(3-cycle)=1.000  {'identity': 0.0, 'transposition': 0.0, '3-cycle': 1.0, 'failed': 0.0}
+C v7:b=0.2:dd=on | correction Re from v7:b=1.4:dd=on      point 3-cycle       P(3-cycle)=0.952  {'identity': 0.0, 'transposition': 0.048, '3-cycle': 0.952, 'failed': 0.0}
+C v7:b=0.2:dd=on | correction both from v7:b=1.4:dd=on    point transposition P(3-cycle)=0.084  {'identity': 0.0, 'transposition': 0.916, '3-cycle': 0.084, 'failed': 0.0}
+C v7:b=1.4:dd=on | correction - from -                    point identity      P(transposition)=0.370  {'identity': 0.594, 'transposition': 0.37, '3-cycle': 0.036, 'failed': 0.0}
+C v7:b=1.4:dd=on | correction Re from v7:b=1.4:dd=on      point identity      P(transposition)=0.338  {'identity': 0.628, 'transposition': 0.338, '3-cycle': 0.034, 'failed': 0.0}
+C v7:b=1.4:dd=on | correction Im from v7:b=1.4:dd=on      point identity      P(transposition)=0.572  {'identity': 0.428, 'transposition': 0.572, '3-cycle': 0.0, 'failed': 0.0}
+C v7:b=1.4:dd=on | correction both from v7:b=1.4:dd=on    point identity      P(transposition)=0.184  {'identity': 0.816, 'transposition': 0.184, '3-cycle': 0.0, 'failed': 0.0}
+C v7:b=1.4:dd=on | correction Re from v7:b=0.2:dd=on      point identity      P(transposition)=0.460  {'identity': 0.514, 'transposition': 0.46, '3-cycle': 0.026, 'failed': 0.0}
+C v6:target:dd=off | correction - from -                  point 3-cycle       P(3-cycle)=0.782  {'identity': 0.002, 'transposition': 0.216, '3-cycle': 0.782, 'failed': 0.0}
+C v6:target:dd=off | correction Re from v6:target:dd=off  point transposition P(3-cycle)=0.122  {'identity': 0.0, 'transposition': 0.878, '3-cycle': 0.122, 'failed': 0.0}
+C v6:target:dd=off | correction Im from v6:target:dd=off  point 3-cycle       P(3-cycle)=1.000  {'identity': 0.0, 'transposition': 0.0, '3-cycle': 1.0, 'failed': 0.0}
+C v6:target:dd=off | correction both from v6:target:dd=off point 3-cycle       P(3-cycle)=0.998  {'identity': 0.0, 'transposition': 0.002, '3-cycle': 0.998, 'failed': 0.0}
+C v6:target:dd=off | correction Re from v6:control:dd=off point transposition P(3-cycle)=0.022  {'identity': 0.004, 'transposition': 0.974, '3-cycle': 0.022, 'failed': 0.0}
+C v6:target:dd=off | correction Im from v6:control:dd=off point 3-cycle       P(3-cycle)=1.000  {'identity': 0.0, 'transposition': 0.0, '3-cycle': 1.0, 'failed': 0.0}
+C v6:target:dd=off | correction both from v6:control:dd=off point 3-cycle       P(3-cycle)=0.904  {'identity': 0.006, 'transposition': 0.09, '3-cycle': 0.904, 'failed': 0.0}
+C v6:control:dd=off | correction - from -                 point identity      P(identity)=1.000  {'identity': 1.0, 'transposition': 0.0, '3-cycle': 0.0, 'failed': 0.0}
+C v7:b=0.2:dd=off | correction - from -                   point identity      P(3-cycle)=0.000  {'identity': 0.98, 'transposition': 0.02, '3-cycle': 0.0, 'failed': 0.0}
+C v7:b=0.2:dd=off | correction Re from v7:b=1.4:dd=off    point transposition P(3-cycle)=0.176  {'identity': 0.064, 'transposition': 0.76, '3-cycle': 0.176, 'failed': 0.0}
+C v7:b=0.2:dd=off | correction both from v7:b=1.4:dd=off  point transposition P(3-cycle)=0.020  {'identity': 0.314, 'transposition': 0.666, '3-cycle': 0.02, 'failed': 0.0}
+C v7:b=1.4:dd=off | correction - from -                   point identity      P(transposition)=0.200  {'identity': 0.8, 'transposition': 0.2, '3-cycle': 0.0, 'failed': 0.0}
+C v7:b=1.4:dd=off | correction Re from v7:b=1.4:dd=off    point transposition P(transposition)=0.716  {'identity': 0.284, 'transposition': 0.716, '3-cycle': 0.0, 'failed': 0.0}
+C v7:b=1.4:dd=off | correction Im from v7:b=1.4:dd=off    point identity      P(transposition)=0.088  {'identity': 0.912, 'transposition': 0.088, '3-cycle': 0.0, 'failed': 0.0}
+C v7:b=1.4:dd=off | correction both from v7:b=1.4:dd=off  point identity      P(transposition)=0.600  {'identity': 0.4, 'transposition': 0.6, '3-cycle': 0.0, 'failed': 0.0}
+C v7:b=1.4:dd=off | correction Re from v7:b=0.2:dd=off    point identity      P(transposition)=0.650  {'identity': 0.35, 'transposition': 0.65, '3-cycle': 0.0, 'failed': 0.0}
+saved /tmp/odra-check/code/analysis_v6v7_2026-11-09/data/compute.json

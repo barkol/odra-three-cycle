@@ -1,0 +1,19 @@
+{
+ "zeta_kHz": {
+  "QB3-QB1": 281.7,
+  "QB3-QB2": -108.9,
+  "QB3-QB4": 73.2,
+  "QB3-QB5": -112.9
+ },
+ "delta_kHz": [
+  -1.9,
+  -8.1,
+  48.9,
+  -43.1,
+  -38.1
+ ],
+ "kappa": 0.004,
+ "logL": -28549306.95409186,
+ "logL_zeta0": -28582006.20922173,
+ "circuits": "qiskit 2.1.2 compilation (as executed on Odra, run v6)"
+}

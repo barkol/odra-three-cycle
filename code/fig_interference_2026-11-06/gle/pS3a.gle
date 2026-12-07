@@ -1,0 +1,1761 @@
+size 20 14
+set font texcmr
+set hei 0.220
+set lwidth 0.006
+set cap round
+set join round
+begin path stroke fill rgb255(238,238,238)
+amove 1.5500 3.0000
+aline 4.2198 1.0603
+aline 7.1431 2.3619
+aline 4.4733 4.3016
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.1585 4.1364
+aline 4.3828 3.9734
+aline 4.3828 4.5734
+aline 4.1585 4.7364
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.3828 3.9734
+aline 4.6897 4.1101
+aline 4.6897 4.7101
+aline 4.3828 4.5734
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.1585 4.7364
+aline 4.3828 4.5734
+aline 4.6897 4.7101
+aline 4.4655 4.8730
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.4255 3.9424
+aline 4.6498 3.7795
+aline 4.6498 4.3795
+aline 4.4255 4.5424
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.6498 3.7795
+aline 4.9567 3.9161
+aline 4.9567 4.5161
+aline 4.6498 4.3795
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.4255 4.5424
+aline 4.6498 4.3795
+aline 4.9567 4.5161
+aline 4.7324 4.6791
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.8260 3.6514
+aline 5.0502 3.4885
+aline 5.0502 4.0285
+aline 4.8260 4.1914
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.0502 3.4885
+aline 5.3572 3.6252
+aline 5.3572 4.1652
+aline 5.0502 4.0285
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.8260 4.1914
+aline 5.0502 4.0285
+aline 5.3572 4.1652
+aline 5.1329 4.3281
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.0929 3.4575
+aline 5.3172 3.2945
+aline 5.3172 3.8945
+aline 5.0929 4.0575
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.3172 3.2945
+aline 5.6241 3.4312
+aline 5.6241 4.0312
+aline 5.3172 3.8945
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.0929 4.0575
+aline 5.3172 3.8945
+aline 5.6241 4.0312
+aline 5.3999 4.1941
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.3599 3.2635
+aline 5.5842 3.1006
+aline 5.5842 3.7006
+aline 5.3599 3.8635
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.5842 3.1006
+aline 5.8911 3.2372
+aline 5.8911 3.8372
+aline 5.5842 3.7006
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.3599 3.8635
+aline 5.5842 3.7006
+aline 5.8911 3.8372
+aline 5.6669 4.0002
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.7604 2.9725
+aline 5.9846 2.8096
+aline 5.9846 3.0616
+aline 5.7604 3.2245
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.9846 2.8096
+aline 6.2916 2.9463
+aline 6.2916 3.1983
+aline 5.9846 3.0616
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.7604 3.2245
+aline 5.9846 3.0616
+aline 6.2916 3.1983
+aline 6.0673 3.3612
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 6.0273 2.7786
+aline 6.2516 2.6156
+aline 6.2516 2.9276
+aline 6.0273 3.0906
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 6.2516 2.6156
+aline 6.5586 2.7523
+aline 6.5586 3.0643
+aline 6.2516 2.9276
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 6.0273 3.0906
+aline 6.2516 2.9276
+aline 6.5586 3.0643
+aline 6.3343 3.2272
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 6.2943 2.5846
+aline 6.5186 2.4217
+aline 6.5186 3.0187
+aline 6.2943 3.1816
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 6.5186 2.4217
+aline 6.8255 2.5583
+aline 6.8255 3.1553
+aline 6.5186 3.0187
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 6.2943 3.1816
+aline 6.5186 3.0187
+aline 6.8255 3.1553
+aline 6.6013 3.3183
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 6.5613 2.3906
+aline 6.7856 2.2277
+aline 6.7856 2.8277
+aline 6.5613 2.9906
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 6.7856 2.2277
+aline 7.0925 2.3644
+aline 7.0925 2.9644
+aline 6.7856 2.8277
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 6.5613 2.9906
+aline 6.7856 2.8277
+aline 7.0925 2.9644
+aline 6.8683 3.1273
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.7931 3.9737
+aline 4.0174 3.8107
+aline 4.0174 4.4107
+aline 3.7931 4.5737
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.0174 3.8107
+aline 4.3243 3.9474
+aline 4.3243 4.5474
+aline 4.0174 4.4107
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.7931 4.5737
+aline 4.0174 4.4107
+aline 4.3243 4.5474
+aline 4.1001 4.7103
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.0601 3.7797
+aline 4.2843 3.6168
+aline 4.2843 4.2168
+aline 4.0601 4.3797
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.2843 3.6168
+aline 4.5913 3.7534
+aline 4.5913 4.3534
+aline 4.2843 4.2168
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.0601 4.3797
+aline 4.2843 4.2168
+aline 4.5913 4.3534
+aline 4.3670 4.5164
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.4605 3.4887
+aline 4.6848 3.3258
+aline 4.6848 3.9258
+aline 4.4605 4.0887
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.6848 3.3258
+aline 4.9918 3.4625
+aline 4.9918 4.0625
+aline 4.6848 3.9258
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.4605 4.0887
+aline 4.6848 3.9258
+aline 4.9918 4.0625
+aline 4.7675 4.2254
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.7275 3.2948
+aline 4.9518 3.1318
+aline 4.9518 3.7318
+aline 4.7275 3.8948
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.9518 3.1318
+aline 5.2587 3.2685
+aline 5.2587 3.8685
+aline 4.9518 3.7318
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.7275 3.8948
+aline 4.9518 3.7318
+aline 5.2587 3.8685
+aline 5.0345 4.0314
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.9945 3.1008
+aline 5.2188 2.9379
+aline 5.2188 3.5379
+aline 4.9945 3.7008
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.2188 2.9379
+aline 5.5257 3.0745
+aline 5.5257 3.6745
+aline 5.2188 3.5379
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.9945 3.7008
+aline 5.2188 3.5379
+aline 5.5257 3.6745
+aline 5.3014 3.8375
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.3950 2.8099
+aline 5.6192 2.6469
+aline 5.6192 3.0159
+aline 5.3950 3.1789
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.6192 2.6469
+aline 5.9262 2.7836
+aline 5.9262 3.1526
+aline 5.6192 3.0159
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.3950 3.1789
+aline 5.6192 3.0159
+aline 5.9262 3.1526
+aline 5.7019 3.3155
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.6619 2.6159
+aline 5.8862 2.4529
+aline 5.8862 2.8879
+aline 5.6619 3.0509
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.8862 2.4529
+aline 6.1931 2.5896
+aline 6.1931 3.0246
+aline 5.8862 2.8879
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.6619 3.0509
+aline 5.8862 2.8879
+aline 6.1931 3.0246
+aline 5.9689 3.1875
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.9289 2.4219
+aline 6.1532 2.2590
+aline 6.1532 2.8590
+aline 5.9289 3.0219
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 6.1532 2.2590
+aline 6.4601 2.3956
+aline 6.4601 2.9956
+aline 6.1532 2.8590
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.9289 3.0219
+aline 6.1532 2.8590
+aline 6.4601 2.9956
+aline 6.2359 3.1586
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 6.1959 2.2279
+aline 6.4201 2.0650
+aline 6.4201 2.6650
+aline 6.1959 2.8279
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 6.4201 2.0650
+aline 6.7271 2.2017
+aline 6.7271 2.8017
+aline 6.4201 2.6650
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 6.1959 2.8279
+aline 6.4201 2.6650
+aline 6.7271 2.8017
+aline 6.5028 2.9646
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.4277 3.8110
+aline 3.6519 3.6480
+aline 3.6519 4.2480
+aline 3.4277 4.4110
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.6519 3.6480
+aline 3.9589 3.7847
+aline 3.9589 4.3847
+aline 3.6519 4.2480
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.4277 4.4110
+aline 3.6519 4.2480
+aline 3.9589 4.3847
+aline 3.7346 4.5476
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.6947 3.6170
+aline 3.9189 3.4541
+aline 3.9189 4.0541
+aline 3.6947 4.2170
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.9189 3.4541
+aline 4.2259 3.5907
+aline 4.2259 4.1907
+aline 3.9189 4.0541
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.6947 4.2170
+aline 3.9189 4.0541
+aline 4.2259 4.1907
+aline 4.0016 4.3537
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.0951 3.3260
+aline 4.3194 3.1631
+aline 4.3194 3.7631
+aline 4.0951 3.9260
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.3194 3.1631
+aline 4.6263 3.2998
+aline 4.6263 3.8998
+aline 4.3194 3.7631
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.0951 3.9260
+aline 4.3194 3.7631
+aline 4.6263 3.8998
+aline 4.4021 4.0627
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.3621 3.1321
+aline 4.5864 2.9691
+aline 4.5864 3.5691
+aline 4.3621 3.7321
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.5864 2.9691
+aline 4.8933 3.1058
+aline 4.8933 3.7058
+aline 4.5864 3.5691
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.3621 3.7321
+aline 4.5864 3.5691
+aline 4.8933 3.7058
+aline 4.6690 3.8687
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.6291 2.9381
+aline 4.8533 2.7752
+aline 4.8533 3.3752
+aline 4.6291 3.5381
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.8533 2.7752
+aline 5.1603 2.9118
+aline 5.1603 3.5118
+aline 4.8533 3.3752
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.6291 3.5381
+aline 4.8533 3.3752
+aline 5.1603 3.5118
+aline 4.9360 3.6748
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.0295 2.6472
+aline 5.2538 2.4842
+aline 5.2538 3.0692
+aline 5.0295 3.2322
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.2538 2.4842
+aline 5.5607 2.6209
+aline 5.5607 3.2059
+aline 5.2538 3.0692
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.0295 3.2322
+aline 5.2538 3.0692
+aline 5.5607 3.2059
+aline 5.3365 3.3688
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.2965 2.4532
+aline 5.5208 2.2903
+aline 5.5208 2.8798
+aline 5.2965 3.0427
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.5208 2.2903
+aline 5.8277 2.4269
+aline 5.8277 3.0164
+aline 5.5208 2.8798
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.2965 3.0427
+aline 5.5208 2.8798
+aline 5.8277 3.0164
+aline 5.6035 3.1794
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.5635 2.2592
+aline 5.7877 2.0963
+aline 5.7877 2.6963
+aline 5.5635 2.8592
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.7877 2.0963
+aline 6.0947 2.2329
+aline 6.0947 2.8329
+aline 5.7877 2.6963
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.5635 2.8592
+aline 5.7877 2.6963
+aline 6.0947 2.8329
+aline 5.8704 2.9959
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.8305 2.0652
+aline 6.0547 1.9023
+aline 6.0547 2.5023
+aline 5.8305 2.6652
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 6.0547 1.9023
+aline 6.3617 2.0390
+aline 6.3617 2.6390
+aline 6.0547 2.5023
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.8305 2.6652
+aline 6.0547 2.5023
+aline 6.3617 2.6390
+aline 6.1374 2.8019
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.0623 3.6483
+aline 3.2865 3.4853
+aline 3.2865 4.0613
+aline 3.0623 4.2243
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.2865 3.4853
+aline 3.5935 3.6220
+aline 3.5935 4.1980
+aline 3.2865 4.0613
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.0623 4.2243
+aline 3.2865 4.0613
+aline 3.5935 4.1980
+aline 3.3692 4.3609
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.3292 3.4543
+aline 3.5535 3.2914
+aline 3.5535 3.8734
+aline 3.3292 4.0363
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.5535 3.2914
+aline 3.8605 3.4280
+aline 3.8605 4.0100
+aline 3.5535 3.8734
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.3292 4.0363
+aline 3.5535 3.8734
+aline 3.8605 4.0100
+aline 3.6362 4.1730
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.7297 3.1634
+aline 3.9540 3.0004
+aline 3.9540 3.5644
+aline 3.7297 3.7274
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.9540 3.0004
+aline 4.2609 3.1371
+aline 4.2609 3.7011
+aline 3.9540 3.5644
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.7297 3.7274
+aline 3.9540 3.5644
+aline 4.2609 3.7011
+aline 4.0367 3.8640
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.9967 2.9694
+aline 4.2209 2.8065
+aline 4.2209 3.3885
+aline 3.9967 3.5514
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.2209 2.8065
+aline 4.5279 2.9431
+aline 4.5279 3.5251
+aline 4.2209 3.3885
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.9967 3.5514
+aline 4.2209 3.3885
+aline 4.5279 3.5251
+aline 4.3036 3.6880
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.2637 2.7754
+aline 4.4879 2.6125
+aline 4.4879 3.1945
+aline 4.2637 3.3574
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.4879 2.6125
+aline 4.7949 2.7491
+aline 4.7949 3.3311
+aline 4.4879 3.1945
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.2637 3.3574
+aline 4.4879 3.1945
+aline 4.7949 3.3311
+aline 4.5706 3.4941
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.6641 2.4845
+aline 4.8884 2.3215
+aline 4.8884 2.6215
+aline 4.6641 2.7845
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.8884 2.3215
+aline 5.1953 2.4582
+aline 5.1953 2.7582
+aline 4.8884 2.6215
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.6641 2.7845
+aline 4.8884 2.6215
+aline 5.1953 2.7582
+aline 4.9711 2.9211
+closepath
+end path
+begin path stroke fill rgb255(165,95,0)
+amove 4.6641 2.7845
+aline 4.8884 2.6215
+aline 4.8884 2.6635
+aline 4.6641 2.8265
+closepath
+end path
+begin path stroke fill rgb255(205,130,10)
+amove 4.8884 2.6215
+aline 5.1953 2.7582
+aline 5.1953 2.8002
+aline 4.8884 2.6635
+closepath
+end path
+set lwidth 0.022
+begin path stroke fill rgb255(240,170,40)
+amove 4.6641 2.8265
+aline 4.8884 2.6635
+aline 5.1953 2.8002
+aline 4.9711 2.9631
+closepath
+end path
+set lwidth 0.006
+begin path stroke fill rgb255(46,84,140)
+amove 4.9311 2.2905
+aline 5.1554 2.1276
+aline 5.1554 2.6616
+aline 4.9311 2.8245
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.1554 2.1276
+aline 5.4623 2.2642
+aline 5.4623 2.7982
+aline 5.1554 2.6616
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.9311 2.8245
+aline 5.1554 2.6616
+aline 5.4623 2.7982
+aline 5.2380 2.9612
+closepath
+end path
+begin path stroke fill rgb255(165,95,0)
+amove 4.9311 2.8245
+aline 5.1554 2.6616
+aline 5.1554 2.6736
+aline 4.9311 2.8365
+closepath
+end path
+begin path stroke fill rgb255(205,130,10)
+amove 5.1554 2.6616
+aline 5.4623 2.7982
+aline 5.4623 2.8102
+aline 5.1554 2.6736
+closepath
+end path
+set lwidth 0.022
+begin path stroke fill rgb255(240,170,40)
+amove 4.9311 2.8365
+aline 5.1554 2.6736
+aline 5.4623 2.8102
+aline 5.2380 2.9732
+closepath
+end path
+set lwidth 0.006
+begin path stroke fill rgb255(46,84,140)
+amove 5.1981 2.0965
+aline 5.4223 1.9336
+aline 5.4223 2.5036
+aline 5.1981 2.6665
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.4223 1.9336
+aline 5.7293 2.0703
+aline 5.7293 2.6403
+aline 5.4223 2.5036
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.1981 2.6665
+aline 5.4223 2.5036
+aline 5.7293 2.6403
+aline 5.5050 2.8032
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.4650 1.9026
+aline 5.6893 1.7396
+aline 5.6893 2.2916
+aline 5.4650 2.4546
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.6893 1.7396
+aline 5.9963 1.8763
+aline 5.9963 2.4283
+aline 5.6893 2.2916
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.4650 2.4546
+aline 5.6893 2.2916
+aline 5.9963 2.4283
+aline 5.7720 2.5912
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.6968 3.4856
+aline 2.9211 3.3226
+aline 2.9211 3.9166
+aline 2.6968 4.0796
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 2.9211 3.3226
+aline 3.2281 3.4593
+aline 3.2281 4.0533
+aline 2.9211 3.9166
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.6968 4.0796
+aline 2.9211 3.9166
+aline 3.2281 4.0533
+aline 3.0038 4.2162
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.9638 3.2916
+aline 3.1881 3.1287
+aline 3.1881 3.7287
+aline 2.9638 3.8916
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.1881 3.1287
+aline 3.4950 3.2653
+aline 3.4950 3.8653
+aline 3.1881 3.7287
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.9638 3.8916
+aline 3.1881 3.7287
+aline 3.4950 3.8653
+aline 3.2708 4.0283
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.3643 3.0007
+aline 3.5885 2.8377
+aline 3.5885 3.4257
+aline 3.3643 3.5887
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.5885 2.8377
+aline 3.8955 2.9744
+aline 3.8955 3.5624
+aline 3.5885 3.4257
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.3643 3.5887
+aline 3.5885 3.4257
+aline 3.8955 3.5624
+aline 3.6712 3.7253
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.6313 2.8067
+aline 3.8555 2.6438
+aline 3.8555 3.2438
+aline 3.6313 3.4067
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.8555 2.6438
+aline 4.1625 2.7804
+aline 4.1625 3.3804
+aline 3.8555 3.2438
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.6313 3.4067
+aline 3.8555 3.2438
+aline 4.1625 3.3804
+aline 3.9382 3.5434
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.8982 2.6127
+aline 4.1225 2.4498
+aline 4.1225 3.0498
+aline 3.8982 3.2127
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.1225 2.4498
+aline 4.4294 2.5865
+aline 4.4294 3.1865
+aline 4.1225 3.0498
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.8982 3.2127
+aline 4.1225 3.0498
+aline 4.4294 3.1865
+aline 4.2052 3.3494
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.2987 2.3218
+aline 4.5230 2.1588
+aline 4.5230 2.2488
+aline 4.2987 2.4118
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.5230 2.1588
+aline 4.8299 2.2955
+aline 4.8299 2.3855
+aline 4.5230 2.2488
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.2987 2.4118
+aline 4.5230 2.2488
+aline 4.8299 2.3855
+aline 4.6057 2.5484
+closepath
+end path
+begin path stroke fill rgb255(165,95,0)
+amove 4.2987 2.4118
+aline 4.5230 2.2488
+aline 4.5230 2.2668
+aline 4.2987 2.4298
+closepath
+end path
+begin path stroke fill rgb255(205,130,10)
+amove 4.5230 2.2488
+aline 4.8299 2.3855
+aline 4.8299 2.4035
+aline 4.5230 2.2668
+closepath
+end path
+set lwidth 0.022
+begin path stroke fill rgb255(240,170,40)
+amove 4.2987 2.4298
+aline 4.5230 2.2668
+aline 4.8299 2.4035
+aline 4.6057 2.5664
+closepath
+end path
+set lwidth 0.006
+begin path stroke fill rgb255(46,84,140)
+amove 4.5657 2.1278
+aline 4.7899 1.9649
+aline 4.7899 2.3489
+aline 4.5657 2.5118
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.7899 1.9649
+aline 5.0969 2.1015
+aline 5.0969 2.4855
+aline 4.7899 2.3489
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.5657 2.5118
+aline 4.7899 2.3489
+aline 5.0969 2.4855
+aline 4.8726 2.6485
+closepath
+end path
+begin path stroke fill rgb255(165,95,0)
+amove 4.5657 2.5118
+aline 4.7899 2.3489
+aline 4.7899 2.3549
+aline 4.5657 2.5178
+closepath
+end path
+begin path stroke fill rgb255(205,130,10)
+amove 4.7899 2.3489
+aline 5.0969 2.4855
+aline 5.0969 2.4915
+aline 4.7899 2.3549
+closepath
+end path
+set lwidth 0.022
+begin path stroke fill rgb255(240,170,40)
+amove 4.5657 2.5178
+aline 4.7899 2.3549
+aline 5.0969 2.4915
+aline 4.8726 2.6545
+closepath
+end path
+set lwidth 0.006
+begin path stroke fill rgb255(46,84,140)
+amove 4.8327 1.9338
+aline 5.0569 1.7709
+aline 5.0569 2.1309
+aline 4.8327 2.2938
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.0569 1.7709
+aline 5.3639 1.9076
+aline 5.3639 2.2676
+aline 5.0569 2.1309
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.8327 2.2938
+aline 5.0569 2.1309
+aline 5.3639 2.2676
+aline 5.1396 2.4305
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 5.0996 1.7399
+aline 5.3239 1.5769
+aline 5.3239 2.1649
+aline 5.0996 2.3279
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 5.3239 1.5769
+aline 5.6308 1.7136
+aline 5.6308 2.3016
+aline 5.3239 2.1649
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 5.0996 2.3279
+aline 5.3239 2.1649
+aline 5.6308 2.3016
+aline 5.4066 2.4645
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.3314 3.3229
+aline 2.5557 3.1600
+aline 2.5557 3.7600
+aline 2.3314 3.9229
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 2.5557 3.1600
+aline 2.8626 3.2966
+aline 2.8626 3.8966
+aline 2.5557 3.7600
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.3314 3.9229
+aline 2.5557 3.7600
+aline 2.8626 3.8966
+aline 2.6384 4.0596
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.5984 3.1289
+aline 2.8227 2.9660
+aline 2.8227 3.5660
+aline 2.5984 3.7289
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 2.8227 2.9660
+aline 3.1296 3.1026
+aline 3.1296 3.7026
+aline 2.8227 3.5660
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.5984 3.7289
+aline 2.8227 3.5660
+aline 3.1296 3.7026
+aline 2.9054 3.8656
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.9989 2.8380
+aline 3.2231 2.6750
+aline 3.2231 3.2750
+aline 2.9989 3.4380
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.2231 2.6750
+aline 3.5301 2.8117
+aline 3.5301 3.4117
+aline 3.2231 3.2750
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.9989 3.4380
+aline 3.2231 3.2750
+aline 3.5301 3.4117
+aline 3.3058 3.5746
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.2658 2.6440
+aline 3.4901 2.4811
+aline 3.4901 3.0811
+aline 3.2658 3.2440
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.4901 2.4811
+aline 3.7971 2.6177
+aline 3.7971 3.2177
+aline 3.4901 3.0811
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.2658 3.2440
+aline 3.4901 3.0811
+aline 3.7971 3.2177
+aline 3.5728 3.3807
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.5328 2.4500
+aline 3.7571 2.2871
+aline 3.7571 2.8871
+aline 3.5328 3.0500
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.7571 2.2871
+aline 4.0640 2.4238
+aline 4.0640 3.0238
+aline 3.7571 2.8871
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.5328 3.0500
+aline 3.7571 2.8871
+aline 4.0640 3.0238
+aline 3.8398 3.1867
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.9333 2.1591
+aline 4.1575 1.9961
+aline 4.1575 2.5961
+aline 3.9333 2.7591
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.1575 1.9961
+aline 4.4645 2.1328
+aline 4.4645 2.7328
+aline 4.1575 2.5961
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.9333 2.7591
+aline 4.1575 2.5961
+aline 4.4645 2.7328
+aline 4.2402 2.8957
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.2003 1.9651
+aline 4.4245 1.8022
+aline 4.4245 2.4022
+aline 4.2003 2.5651
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.4245 1.8022
+aline 4.7315 1.9388
+aline 4.7315 2.5388
+aline 4.4245 2.4022
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.2003 2.5651
+aline 4.4245 2.4022
+aline 4.7315 2.5388
+aline 4.5072 2.7018
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.4672 1.7711
+aline 4.6915 1.6082
+aline 4.6915 2.1782
+aline 4.4672 2.3411
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.6915 1.6082
+aline 4.9984 1.7449
+aline 4.9984 2.3149
+aline 4.6915 2.1782
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.4672 2.3411
+aline 4.6915 2.1782
+aline 4.9984 2.3149
+aline 4.7742 2.4778
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.7342 1.5772
+aline 4.9585 1.4142
+aline 4.9585 2.0142
+aline 4.7342 2.1772
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.9585 1.4142
+aline 5.2654 1.5509
+aline 5.2654 2.1509
+aline 4.9585 2.0142
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.7342 2.1772
+aline 4.9585 2.0142
+aline 5.2654 2.1509
+aline 5.0412 2.3138
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 1.9660 3.1602
+aline 2.1903 2.9973
+aline 2.1903 3.5973
+aline 1.9660 3.7602
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 2.1903 2.9973
+aline 2.4972 3.1339
+aline 2.4972 3.7339
+aline 2.1903 3.5973
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 1.9660 3.7602
+aline 2.1903 3.5973
+aline 2.4972 3.7339
+aline 2.2730 3.8969
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.2330 2.9662
+aline 2.4572 2.8033
+aline 2.4572 3.4033
+aline 2.2330 3.5662
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 2.4572 2.8033
+aline 2.7642 2.9400
+aline 2.7642 3.5400
+aline 2.4572 3.4033
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.2330 3.5662
+aline 2.4572 3.4033
+aline 2.7642 3.5400
+aline 2.5399 3.7029
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.6334 2.6753
+aline 2.8577 2.5123
+aline 2.8577 3.1123
+aline 2.6334 3.2753
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 2.8577 2.5123
+aline 3.1647 2.6490
+aline 3.1647 3.2490
+aline 2.8577 3.1123
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.6334 3.2753
+aline 2.8577 3.1123
+aline 3.1647 3.2490
+aline 2.9404 3.4119
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.9004 2.4813
+aline 3.1247 2.3184
+aline 3.1247 2.9184
+aline 2.9004 3.0813
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.1247 2.3184
+aline 3.4316 2.4550
+aline 3.4316 3.0550
+aline 3.1247 2.9184
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.9004 3.0813
+aline 3.1247 2.9184
+aline 3.4316 3.0550
+aline 3.2074 3.2180
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.1674 2.2873
+aline 3.3917 2.1244
+aline 3.3917 2.7244
+aline 3.1674 2.8873
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.3917 2.1244
+aline 3.6986 2.2611
+aline 3.6986 2.8611
+aline 3.3917 2.7244
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.1674 2.8873
+aline 3.3917 2.7244
+aline 3.6986 2.8611
+aline 3.4744 3.0240
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.5679 1.9964
+aline 3.7921 1.8334
+aline 3.7921 2.3614
+aline 3.5679 2.5244
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.7921 1.8334
+aline 4.0991 1.9701
+aline 4.0991 2.4981
+aline 3.7921 2.3614
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.5679 2.5244
+aline 3.7921 2.3614
+aline 4.0991 2.4981
+aline 3.8748 2.6610
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.8348 1.8024
+aline 4.0591 1.6395
+aline 4.0591 2.2395
+aline 3.8348 2.4024
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.0591 1.6395
+aline 4.3660 1.7761
+aline 4.3660 2.3761
+aline 4.0591 2.2395
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.8348 2.4024
+aline 4.0591 2.2395
+aline 4.3660 2.3761
+aline 4.1418 2.5391
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.1018 1.6084
+aline 4.3261 1.4455
+aline 4.3261 2.0275
+aline 4.1018 2.1904
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.3261 1.4455
+aline 4.6330 1.5822
+aline 4.6330 2.1642
+aline 4.3261 2.0275
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.1018 2.1904
+aline 4.3261 2.0275
+aline 4.6330 2.1642
+aline 4.4088 2.3271
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.3688 1.4145
+aline 4.5930 1.2515
+aline 4.5930 1.8515
+aline 4.3688 2.0145
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.5930 1.2515
+aline 4.9000 1.3882
+aline 4.9000 1.9882
+aline 4.5930 1.8515
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.3688 2.0145
+aline 4.5930 1.8515
+aline 4.9000 1.9882
+aline 4.6757 2.1511
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 1.6006 2.9975
+aline 1.8249 2.8346
+aline 1.8249 3.4346
+aline 1.6006 3.5975
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 1.8249 2.8346
+aline 2.1318 2.9712
+aline 2.1318 3.5712
+aline 1.8249 3.4346
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 1.6006 3.5975
+aline 1.8249 3.4346
+aline 2.1318 3.5712
+aline 1.9075 3.7342
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 1.8676 2.8035
+aline 2.0918 2.6406
+aline 2.0918 3.2406
+aline 1.8676 3.4035
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 2.0918 2.6406
+aline 2.3988 2.7773
+aline 2.3988 3.3773
+aline 2.0918 3.2406
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 1.8676 3.4035
+aline 2.0918 3.2406
+aline 2.3988 3.3773
+aline 2.1745 3.5402
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.2680 2.5126
+aline 2.4923 2.3496
+aline 2.4923 2.9496
+aline 2.2680 3.1126
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 2.4923 2.3496
+aline 2.7992 2.4863
+aline 2.7992 3.0863
+aline 2.4923 2.9496
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.2680 3.1126
+aline 2.4923 2.9496
+aline 2.7992 3.0863
+aline 2.5750 3.2492
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.5350 2.3186
+aline 2.7593 2.1557
+aline 2.7593 2.7497
+aline 2.5350 2.9126
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 2.7593 2.1557
+aline 3.0662 2.2923
+aline 3.0662 2.8863
+aline 2.7593 2.7497
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.5350 2.9126
+aline 2.7593 2.7497
+aline 3.0662 2.8863
+aline 2.8420 3.0493
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 2.8020 2.1246
+aline 3.0262 1.9617
+aline 3.0262 2.5617
+aline 2.8020 2.7246
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.0262 1.9617
+aline 3.3332 2.0984
+aline 3.3332 2.6984
+aline 3.0262 2.5617
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 2.8020 2.7246
+aline 3.0262 2.5617
+aline 3.3332 2.6984
+aline 3.1089 2.8613
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.2024 1.8337
+aline 3.4267 1.6707
+aline 3.4267 1.7727
+aline 3.2024 1.9357
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.4267 1.6707
+aline 3.7337 1.8074
+aline 3.7337 1.9094
+aline 3.4267 1.7727
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.2024 1.9357
+aline 3.4267 1.7727
+aline 3.7337 1.9094
+aline 3.5094 2.0723
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.4694 1.6397
+aline 3.6937 1.4768
+aline 3.6937 1.9508
+aline 3.4694 2.1137
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.6937 1.4768
+aline 4.0006 1.6134
+aline 4.0006 2.0874
+aline 3.6937 1.9508
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.4694 2.1137
+aline 3.6937 1.9508
+aline 4.0006 2.0874
+aline 3.7764 2.2504
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 3.7364 1.4457
+aline 3.9607 1.2828
+aline 3.9607 1.6788
+aline 3.7364 1.8417
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 3.9607 1.2828
+aline 4.2676 1.4195
+aline 4.2676 1.8155
+aline 3.9607 1.6788
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 3.7364 1.8417
+aline 3.9607 1.6788
+aline 4.2676 1.8155
+aline 4.0433 1.9784
+closepath
+end path
+begin path stroke fill rgb255(46,84,140)
+amove 4.0034 1.2518
+aline 4.2276 1.0888
+aline 4.2276 1.6888
+aline 4.0034 1.8518
+closepath
+end path
+begin path stroke fill rgb255(104,146,196)
+amove 4.2276 1.0888
+aline 4.5346 1.2255
+aline 4.5346 1.8255
+aline 4.2276 1.6888
+closepath
+end path
+begin path stroke fill rgb255(178,210,238)
+amove 4.0034 1.8518
+aline 4.2276 1.6888
+aline 4.5346 1.8255
+aline 4.3103 1.9884
+closepath
+end path
+set just rc
+set hei 0.220
+amove 1.5535 2.8575
+write "(2,1) 1.10"
+set just rc
+set hei 0.220
+amove 1.8205 2.6635
+write "(3) 1.27"
+set just rc
+set hei 0.220
+amove 2.2209 2.3726
+write "(2,2) 0.70"
+set just rc
+set hei 0.220
+amove 2.4879 2.1786
+write "(3,1) 0.87"
+set just rc
+set hei 0.220
+amove 2.7549 1.9847
+write "(4) 0.93"
+set just rc
+set hei 0.220
+amove 3.1553 1.6937
+write "(3,2) 0.36"
+set just rc
+set hei 0.220
+amove 3.4223 1.4997
+write "(2,2,1) 0.37"
+set just rc
+set hei 0.220
+amove 3.6893 1.3058
+write "(5) 0.61"
+set just rc
+set hei 0.220
+amove 3.9563 1.1118
+write "(1^5) 0.72"
+set just lc
+set hei 0.202
+amove 4.4805 1.0442
+write "26"
+set just lc
+set hei 0.202
+amove 4.8459 1.2069
+write "32"
+set just lc
+set hei 0.202
+amove 5.2113 1.3695
+write "40"
+set just lc
+set hei 0.202
+amove 5.5767 1.5322
+write "26"
+set just lc
+set hei 0.202
+amove 5.9421 1.6949
+write "32"
+set just lc
+set hei 0.202
+amove 6.3076 1.8576
+write "e1"
+set just lc
+set hei 0.202
+amove 6.6730 2.0203
+write "e2"
+set just lc
+set hei 0.202
+amove 7.0384 2.1830
+write "e5"
+set lwidth 0.006
+set color black
+amove 4.5940 0.6133
+aline 5.2664 0.9127
+set color black
+set lwidth 0.006
+set just lc
+set hei 0.220
+amove 5.0502 0.5930
+write "none"
+set lwidth 0.006
+set color black
+amove 5.3248 0.9387
+aline 5.6318 1.0754
+set color black
+set lwidth 0.006
+set just lc
+set hei 0.220
+amove 5.5983 0.8370
+write "\sigma"
+set lwidth 0.006
+set color black
+amove 5.6902 1.1014
+aline 6.3626 1.4008
+set color black
+set lwidth 0.006
+set just lc
+set hei 0.220
+amove 6.1464 1.0811
+write "e_1"
+set lwidth 0.006
+set color black
+amove 6.4211 1.4268
+aline 7.4589 1.8889
+set color black
+set lwidth 0.006
+set just lc
+set hei 0.220
+amove 7.0600 1.4878
+write "kept"
+set lwidth 0.012
+set color black
+amove 1.5500 3.0000
+aline 1.5500 3.6000
+set color black
+set lwidth 0.006
+set lwidth 0.012
+set color black
+amove 1.5000 3.0000
+aline 1.5500 3.0000
+set color black
+set lwidth 0.006
+set lwidth 0.012
+set color black
+amove 1.5000 3.3000
+aline 1.5500 3.3000
+set color black
+set lwidth 0.006
+set just rc
+set hei 0.198
+amove 1.4600 3.3000
+write "50"
+set lwidth 0.012
+set color black
+amove 1.5000 3.6000
+aline 1.5500 3.6000
+set color black
+set lwidth 0.006
+set just rc
+set hei 0.198
+amove 1.4600 3.6000
+write "100"
+set just bl
+set hei 0.227
+amove 0.0500 5.0416
+write "(a) calibrated rings, type and g_{loop}/\varepsilon"

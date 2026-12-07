@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript below."
+title: "Code and data for: Braiding eigenvalues around a third-order exceptional point on superconducting quantum computers"
+type: software
+license: MIT
+repository-code: "https://github.com/barkol/odra-three-cycle"
+authors:
+  - family-names: Bartkiewicz
+    given-names: Karol
+    affiliation: "Adam Mickiewicz University, Poznań"
+    orcid: "https://orcid.org/0000-0002-5355-7756"
+  - family-names: Miranowicz
+    given-names: Adam
+    affiliation: "Adam Mickiewicz University, Poznań"
+  - family-names: Gnatowski
+    given-names: Andrzej
+    affiliation: "Wrocław University of Science and Technology"
+  - family-names: Święcicki
+    given-names: Krzysztof
+    affiliation: "Wrocław University of Science and Technology"
+  - family-names: Rudy
+    given-names: Jarosław
+    affiliation: "Wrocław University of Science and Technology"
+preferred-citation:
+  type: article
+  title: "Braiding eigenvalues around a third-order exceptional point on superconducting quantum computers"
+  status: submitted
+  authors:
+    - family-names: Bartkiewicz
+      given-names: Karol
+    - family-names: Miranowicz
+      given-names: Adam
+    - family-names: Gnatowski
+      given-names: Andrzej
+    - family-names: Święcicki
+      given-names: Krzysztof
+    - family-names: Rudy
+      given-names: Jarosław

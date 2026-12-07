@@ -1,0 +1,76 @@
+{
+ "opis": "Prognoza dla v5 (Odra), zarejestrowana przed wysłaniem paczki do PWr. Model: kalibracja Odry 24.09.2026 (T1 16.34 us, T2 Ramsey 4.41 us, PRX 1.2e-3, CZ 8.8e-3, odczyt 2.03e-2), czasy z maila A. Gnatowskiego 04.08 (reset 1572 ns, CZ 60 ns, PRX 20 ns, pomiar 1072 ns), dekoherencja w bezczynności wg harmonogramu ALAP, jednakowe T1/T2 na wszystkich kubitach, bez przesłuchu i wycieku. 19 faz x 30 000 strzałów, 500 replik bootstrapu. Układ kubitów: automatyczny (optimization_level=3, seed 20260925).",
+ "data": "2026-09-25 11:20",
+ "konfiguracje": {
+  "target:dt=0.5": {
+   "punkt": "3-cycle",
+   "bootstrap": {
+    "identity": 0.0,
+    "transposition": 0.0,
+    "3-cycle": 1.0,
+    "failed": 0.0
+   },
+   "ci95": [
+    0.9923753814690964,
+    0.9999999999999999
+   ],
+   "cz": 30.0,
+   "resety": 1.0,
+   "glebokosc": 95.0,
+   "staly_szkielet": true
+  },
+  "control:dt=0.5": {
+   "punkt": "identity",
+   "bootstrap": {
+    "identity": 1.0,
+    "transposition": 0.0,
+    "3-cycle": 0.0,
+    "failed": 0.0
+   },
+   "ci95": [
+    0.9923753814690964,
+    0.9999999999999999
+   ],
+   "cz": 30.0,
+   "resety": 1.0,
+   "glebokosc": 95.0,
+   "staly_szkielet": true
+  },
+  "target:dt=0.15": {
+   "punkt": "transposition",
+   "bootstrap": {
+    "identity": 0.3,
+    "transposition": 0.468,
+    "3-cycle": 0.232,
+    "failed": 0.0
+   },
+   "ci95": [
+    0.19712863776715053,
+    0.27095815776541365
+   ],
+   "cz": 30.0,
+   "resety": 1.0,
+   "glebokosc": 95.0,
+   "staly_szkielet": true
+  }
+ },
+ "skan_dt_cel": {
+  "0.1": 0.068,
+  "0.15": 0.232,
+  "0.2": 0.972,
+  "0.25": 0.14,
+  "0.3": 0.796,
+  "0.5": 1.0,
+  "0.6": 1.0,
+  "0.7": 1.0
+ },
+ "skan_dt_kontrola": {
+  "0.1": 0.924,
+  "0.15": 1.0,
+  "0.2": 0.108,
+  "0.25": 1.0,
+  "0.5": 1.0,
+  "0.6": 0.952,
+  "0.7": 0.754
+ }
+}

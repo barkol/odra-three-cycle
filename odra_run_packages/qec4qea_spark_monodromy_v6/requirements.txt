@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+qiskit>=1.0
+qiskit-aer>=0.14
+matplotlib>=3.7
+# for hardware (SPARK_BACKEND=iqm):
+# iqm-client[qiskit]
+# DD needs an iqm-client with CircuitCompilationOptions(dd_mode, dd_strategy) (tested with iqm-client 22.9 / qiskit-iqm 17.8)

@@ -1,0 +1,26 @@
+patches found: 13 (m=6):
+   [75, 74, 73, 72, 59, 55]
+   [81, 80, 82, 83, 84, 85]
+   [104, 105, 117, 106, 107, 97]
+   [93, 94, 95, 99, 92, 91]
+   [139, 155, 154, 135, 153, 152]
+   [26, 27, 25, 37, 24, 17]
+   [68, 69, 70, 78, 67, 66]
+   [12, 13, 14, 15, 11, 10]
+   [100, 101, 116, 121, 122, 123]
+   [50, 49, 38, 29, 48, 47]
+   [2, 1, 3, 4, 5, 6]
+   [35, 34, 33, 32, 39, 53]
+   [137, 147, 148, 149, 146, 145]
+assigned [('T05', 0, [75, 74, 73, 72, 59, 55]), ('T05', 1, [81, 80, 82, 83, 84, 85]), ('C05', 0, [104, 105, 117, 106, 107, 97]), ('C05', 1, [93, 94, 95, 99, 92, 91]), ('C05', 2, [139, 155, 154, 135, 153, 152]), ('C05', 3, [26, 27, 25, 37, 24, 17]), ('C05', 4, [68, 69, 70, 78, 67, 66]), ('C05', 5, [12, 13, 14, 15, 11, 10]), ('C05', 6, [100, 101, 116, 121, 122, 123]), ('C05', 7, [50, 49, 38, 29, 48, 47]), ('C05', 8, [2, 1, 3, 4, 5, 6]), ('C05', 9, [35, 34, 33, 32, 39, 53]), ('T015', 0, [137, 147, 148, 149, 146, 145])]
+compiled 234 circuits in 7s; CZ per circuit min/mean/max 31/31.0/31
+simulated in 77s
+longest circuit 6672 ns; per shot incl. rep_delay 257 us
+  shots 250: QPU time 26.3 s (342 circuits, 2 jobs x 2.2 s overhead)
+  shots 300: QPU time 30.7 s (342 circuits, 2 jobs x 2.2 s overhead)
+  shots 350: QPU time 35.1 s (342 circuits, 2 jobs x 2.2 s overhead)
+  shots 400: QPU time 39.5 s (342 circuits, 2 jobs x 2.2 s overhead)
+  shots 500: QPU time 48.3 s (342 circuits, 2 jobs x 2.2 s overhead)
+T05 (dt 0.5, 2 replicas): pooled 3-cycle (1, 2, 0) boot {'identity': 0.0, 'transposition': 0.0, '3-cycle': 1.0, 'failed': 0.0} | per-patch [('3-cycle', 1.0), ('3-cycle', 0.97)]
+C05 (dt 0.5, 10 replicas): pooled identity (0, 1, 2) boot {'identity': 0.9733333333333334, 'transposition': 0.02666666666666667, '3-cycle': 0.0, 'failed': 0.0} | per-patch [('identity', 0.45), ('identity', 0.52), ('identity', 0.7), ('identity', 0.59), ('identity', 0.56), ('identity', 0.65), ('identity', 0.73), ('identity', 0.58), ('transposition', 0.48), ('identity', 0.4)]
+T015 (dt 0.15, 1 replicas): pooled 3-cycle (1, 2, 0) boot {'identity': 0.16, 'transposition': 0.51, '3-cycle': 0.33, 'failed': 0.0} | per-patch [('3-cycle', 0.31)]

@@ -1,0 +1,8 @@
+patches 13; ISA depth 145; shots 180; estimated QPU 21.0 s; remaining 26 s; margin 3.0
+submitted job 0 db0no97ic60s738mf2gg
+job 0 done, saved
+gate (patch, cfg, acceptance HW, SIM): [(0, 'T05', np.float64(0.693), np.float64(0.704)), (1, 'T05', np.float64(0.674), np.float64(0.703)), (2, 'C05', np.float64(0.699), np.float64(0.702)), (3, 'C05', np.float64(0.679), np.float64(0.712)), (4, 'C05', np.float64(0.711), np.float64(0.711)), (5, 'C05', np.float64(0.677), np.float64(0.709)), (6, 'C05', np.float64(0.646), np.float64(0.692)), (7, 'C05', np.float64(0.683), np.float64(0.701)), (8, 'C05', np.float64(0.701), np.float64(0.688)), (9, 'C05', np.float64(0.676), np.float64(0.695)), (10, 'C05', np.float64(0.398), np.float64(0.681)), (11, 'C05', np.float64(0.605), np.float64(0.252)), (12, 'T015', np.float64(0.585), np.float64(0.39))]
+usage now: 15 s remaining
+submitted job 1 db0nof14b8bs73aaeqc0
+job 1 done, saved
+usage now: 4 s remaining

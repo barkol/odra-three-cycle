@@ -1,0 +1,32 @@
+{
+ "T05": {
+  "kind": "target",
+  "dt": 0.5,
+  "replicas": 2,
+  "shots": 180,
+  "P_pooled_point_correct": 1.0,
+  "P_pooled_correct_and_boot_ge_095": 0.8,
+  "P_single_patch_point_correct": 1.0,
+  "mean_boot_pooled": 0.9789999999999999
+ },
+ "C05": {
+  "kind": "control",
+  "dt": 0.5,
+  "replicas": 10,
+  "shots": 180,
+  "P_pooled_point_correct": 1.0,
+  "P_pooled_correct_and_boot_ge_095": 0.3,
+  "P_single_patch_point_correct": 0.66,
+  "mean_boot_pooled": 0.8926666666666666
+ },
+ "T015": {
+  "kind": "target",
+  "dt": 0.15,
+  "replicas": 1,
+  "shots": 180,
+  "P_pooled_point_correct": 0.3,
+  "P_pooled_correct_and_boot_ge_095": 0.0,
+  "P_single_patch_point_correct": 0.3,
+  "mean_boot_pooled": 0.32633333333333336
+ }
+}

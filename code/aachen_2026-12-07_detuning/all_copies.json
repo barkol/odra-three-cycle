@@ -1,0 +1,610 @@
+[
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 0,
+  "configuration": "target",
+  "dt": 0.5,
+  "qubits": [
+   75,
+   74,
+   73,
+   72,
+   59,
+   55
+  ],
+  "second_ancilla": 0.10270833333333335,
+  "scale": 0.8562077555941698,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.95
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 1,
+  "configuration": "target",
+  "dt": 0.5,
+  "qubits": [
+   81,
+   80,
+   82,
+   83,
+   84,
+   85
+  ],
+  "second_ancilla": 0.11145833333333334,
+  "scale": 0.8639498159181445,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.915
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 2,
+  "configuration": "target",
+  "dt": 0.5,
+  "qubits": [
+   104,
+   105,
+   117,
+   106,
+   107,
+   97
+  ],
+  "second_ancilla": 0.105625,
+  "scale": 0.8541754774896436,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.96
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 3,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   93,
+   94,
+   95,
+   99,
+   92,
+   91
+  ],
+  "second_ancilla": 0.16166666666666668,
+  "scale": 0.7619474379313738,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.54
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 4,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   139,
+   155,
+   154,
+   135,
+   153,
+   152
+  ],
+  "second_ancilla": 0.10041666666666665,
+  "scale": 0.7434800631092342,
+  "point_class": "transposition",
+  "intended": "identity",
+  "P": 0.26
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 5,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   26,
+   27,
+   25,
+   37,
+   24,
+   17
+  ],
+  "second_ancilla": 0.10166666666666667,
+  "scale": 0.8381144457227522,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.55
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 6,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   68,
+   69,
+   70,
+   78,
+   67,
+   66
+  ],
+  "second_ancilla": 0.139375,
+  "scale": 0.7484093270549435,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.4
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 7,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   12,
+   13,
+   14,
+   15,
+   11,
+   10
+  ],
+  "second_ancilla": 0.173125,
+  "scale": 0.7610974589524382,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.83
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 8,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   40,
+   41,
+   42,
+   43,
+   56,
+   63
+  ],
+  "second_ancilla": 0.7083333333333334,
+  "scale": 0.046023101110962916,
+  "point_class": "3-cycle",
+  "intended": "identity",
+  "P": 0.18
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 9,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   100,
+   101,
+   116,
+   121,
+   122,
+   123
+  ],
+  "second_ancilla": 0.12958333333333333,
+  "scale": 0.7629103778554307,
+  "point_class": "transposition",
+  "intended": "identity",
+  "P": 0.525
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 10,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   50,
+   49,
+   38,
+   29,
+   48,
+   47
+  ],
+  "second_ancilla": 0.12291666666666667,
+  "scale": 0.7168623160785973,
+  "point_class": "transposition",
+  "intended": "identity",
+  "P": 0.295
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 11,
+  "configuration": "target",
+  "dt": 0.15,
+  "qubits": [
+   2,
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "second_ancilla": 0.08895833333333333,
+  "scale": 0.7902668111472142,
+  "point_class": "transposition",
+  "intended": "3-cycle",
+  "P": 0.29
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 12,
+  "configuration": "target",
+  "dt": 0.15,
+  "qubits": [
+   128,
+   127,
+   126,
+   129,
+   118,
+   109
+  ],
+  "second_ancilla": 0.9347916666666667,
+  "scale": 0.05563802342579806,
+  "point_class": "identity",
+  "intended": "3-cycle",
+  "P": 0.315
+ },
+ {
+  "run": "run 1 (3 Oct)",
+  "patch": 13,
+  "configuration": "target",
+  "dt": 0.3,
+  "qubits": [
+   35,
+   34,
+   33,
+   32,
+   39,
+   53
+  ],
+  "second_ancilla": 0.13875,
+  "scale": 0.7125490601107133,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.54
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 0,
+  "configuration": "target",
+  "dt": 0.5,
+  "qubits": [
+   75,
+   74,
+   73,
+   72,
+   59,
+   55
+  ],
+  "second_ancilla": 0.10798611111111112,
+  "scale": 0.8545837944381197,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.8
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 1,
+  "configuration": "target",
+  "dt": 0.5,
+  "qubits": [
+   81,
+   80,
+   82,
+   83,
+   84,
+   85
+  ],
+  "second_ancilla": 0.10694444444444445,
+  "scale": 0.8661279707122979,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.795
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 2,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   104,
+   105,
+   117,
+   106,
+   107,
+   97
+  ],
+  "second_ancilla": 0.10034722222222223,
+  "scale": 0.8329184871712751,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.47
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 3,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   93,
+   94,
+   95,
+   99,
+   92,
+   91
+  ],
+  "second_ancilla": 0.09756944444444443,
+  "scale": 0.8359790611115677,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.64
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 4,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   139,
+   155,
+   154,
+   135,
+   153,
+   152
+  ],
+  "second_ancilla": 0.10451388888888888,
+  "scale": 0.7765348329878213,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.305
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 5,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   26,
+   27,
+   25,
+   37,
+   24,
+   17
+  ],
+  "second_ancilla": 0.09930555555555556,
+  "scale": 0.8133282150416649,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.515
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 6,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   68,
+   69,
+   70,
+   78,
+   67,
+   66
+  ],
+  "second_ancilla": 0.14583333333333331,
+  "scale": 0.7815090950511392,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.525
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 7,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   12,
+   13,
+   14,
+   15,
+   11,
+   10
+  ],
+  "second_ancilla": 0.18159722222222222,
+  "scale": 0.7251686204747965,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.66
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 8,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   100,
+   101,
+   116,
+   121,
+   122,
+   123
+  ],
+  "second_ancilla": 0.12083333333333332,
+  "scale": 0.776371482675939,
+  "point_class": "identity",
+  "intended": "identity",
+  "P": 0.42
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 9,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   50,
+   49,
+   38,
+   29,
+   48,
+   47
+  ],
+  "second_ancilla": 0.13159722222222223,
+  "scale": 0.705411810202893,
+  "point_class": "3-cycle",
+  "intended": "identity",
+  "P": 0.245
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 10,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   2,
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "second_ancilla": 0.42256944444444444,
+  "scale": 0.41328940278270826,
+  "point_class": "transposition",
+  "intended": "identity",
+  "P": 0.315
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 11,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   35,
+   34,
+   33,
+   32,
+   39,
+   53
+  ],
+  "second_ancilla": 0.1451388888888889,
+  "scale": 0.7463277388893217,
+  "point_class": "transposition",
+  "intended": "identity",
+  "P": 0.2
+ },
+ {
+  "run": "run 2 (4 Oct)",
+  "patch": 12,
+  "configuration": "target",
+  "dt": 0.15,
+  "qubits": [
+   137,
+   147,
+   148,
+   149,
+   146,
+   145
+  ],
+  "second_ancilla": 0.0,
+  "scale": 0.6283195418938711,
+  "point_class": "transposition",
+  "intended": "3-cycle",
+  "P": 0.125
+ },
+ {
+  "run": "7 Dec",
+  "patch": 0,
+  "configuration": "control",
+  "dt": 0.5,
+  "qubits": [
+   52,
+   53,
+   54,
+   55,
+   59,
+   75
+  ],
+  "second_ancilla": 0.11229166666666666,
+  "scale": 0.8070274237750151,
+  "point_class": "transposition",
+  "intended": "identity",
+  "P": 0.466
+ },
+ {
+  "run": "7 Dec",
+  "patch": 1,
+  "configuration": "target",
+  "dt": 0.5,
+  "qubits": [
+   91,
+   98,
+   111,
+   112,
+   113,
+   114
+  ],
+  "second_ancilla": 0.09666666666666666,
+  "scale": 0.8544822175235964,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.966
+ },
+ {
+  "run": "7 Dec",
+  "patch": 2,
+  "configuration": "half",
+  "dt": 0.5,
+  "qubits": [
+   61,
+   62,
+   63,
+   64,
+   65,
+   66
+  ],
+  "second_ancilla": 0.09708333333333333,
+  "scale": 0.8450606518621486,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.9
+ },
+ {
+  "run": "7 Dec",
+  "patch": 3,
+  "configuration": "half",
+  "dt": 0.5,
+  "qubits": [
+   46,
+   47,
+   57,
+   48,
+   49,
+   38
+  ],
+  "second_ancilla": 0.11145833333333333,
+  "scale": 0.8241137504711444,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.716
+ },
+ {
+  "run": "7 Dec",
+  "patch": 4,
+  "configuration": "half",
+  "dt": 0.5,
+  "qubits": [
+   68,
+   69,
+   78,
+   89,
+   88,
+   87
+  ],
+  "second_ancilla": 0.13895833333333335,
+  "scale": 0.7537210043231927,
+  "point_class": "3-cycle",
+  "intended": "3-cycle",
+  "P": 0.536
+ }
+]

@@ -1,0 +1,41 @@
+{
+  "title": "Code and data for: Braiding eigenvalues around a third-order exceptional point on superconducting quantum computers",
+  "upload_type": "software",
+  "description": "Code, raw measurement counts (IQM Spark Odra, 24 and 29 September, 8 November and 7 December 2026; ibm_aachen, 3 and 4 October and 7 December 2026), calibration data and processed results behind the figures of the manuscript.",
+  "creators": [
+    {
+      "name": "Bartkiewicz, Karol",
+      "affiliation": "Adam Mickiewicz University, Poznań",
+      "orcid": "0000-0002-5355-7756"
+    },
+    {
+      "name": "Miranowicz, Adam",
+      "affiliation": "Adam Mickiewicz University, Poznań"
+    },
+    {
+      "name": "Gnatowski, Andrzej",
+      "affiliation": "Wrocław University of Science and Technology"
+    },
+    {
+      "name": "Święcicki, Krzysztof",
+      "affiliation": "Wrocław University of Science and Technology"
+    },
+    {
+      "name": "Rudy, Jarosław",
+      "affiliation": "Wrocław University of Science and Technology"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "exceptional points",
+    "eigenvalue braiding",
+    "monodromy",
+    "superconducting qubits",
+    "non-Hermitian physics"
+  ],
+  "grants": [
+    {
+      "id": "10.13039/501100000780::101194322"
+    }
+  ]
+}

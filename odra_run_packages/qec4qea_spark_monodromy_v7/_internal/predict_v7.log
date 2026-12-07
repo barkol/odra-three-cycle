@@ -1,0 +1,51 @@
+@@V7 seed=20261106 b=0.2 dd=off rho=None: want 3-cycle | PRIMARY P(want) 0.96 | raw class 3-cycle P(want) 0.85 | scale 0.159 CZ 41 pulses 0.0
+@@V7 seed=20261106 b=1.4 dd=off rho=None: want transposition | PRIMARY P(want) 0.67 | raw class transposition P(want) 0.62 | scale 0.173 CZ 41 pulses 0.0
+@@V7 seed=20261106 b=0.2 dd=on rho=1.0: want 3-cycle | PRIMARY P(want) 0.87 | raw class 3-cycle P(want) 0.93 | scale 0.149 CZ 41 pulses 32.0
+@@V7 seed=20261106 b=1.4 dd=on rho=1.0: want transposition | PRIMARY P(want) 0.60 | raw class transposition P(want) 0.91 | scale 0.159 CZ 41 pulses 32.0
+@@V7 seed=20261106 b=0.2 dd=on rho=1.5: want 3-cycle | PRIMARY P(want) 0.99 | raw class 3-cycle P(want) 1.00 | scale 0.171 CZ 41 pulses 32.0
+@@V7 seed=20261106 b=1.4 dd=on rho=1.5: want transposition | PRIMARY P(want) 0.85 | raw class transposition P(want) 0.94 | scale 0.184 CZ 41 pulses 32.0
+@@V7 seed=20261106 b=0.2 dd=on rho=2.0: want 3-cycle | PRIMARY P(want) 1.00 | raw class 3-cycle P(want) 1.00 | scale 0.185 CZ 41 pulses 32.0
+@@V7 seed=20261106 b=1.4 dd=on rho=2.0: want transposition | PRIMARY P(want) 0.81 | raw class transposition P(want) 0.96 | scale 0.195 CZ 41 pulses 32.0
+@@V7 seed=20261106 b=0.2 dd=on rho=3.0: want 3-cycle | PRIMARY P(want) 1.00 | raw class 3-cycle P(want) 1.00 | scale 0.198 CZ 41 pulses 32.0
+@@V7 seed=20261106 b=1.4 dd=on rho=3.0: want transposition | PRIMARY P(want) 0.82 | raw class transposition P(want) 1.00 | scale 0.210 CZ 41 pulses 32.0
+@@V7 seed=20261105 b=0.2 dd=off rho=None: want 3-cycle | PRIMARY P(want) 0.95 | raw class transposition P(want) 0.11 | scale 0.156 CZ 41 pulses 0.0
+@@V7 seed=20261105 b=1.4 dd=off rho=None: want transposition | PRIMARY P(want) 0.70 | raw class transposition P(want) 0.56 | scale 0.163 CZ 41 pulses 0.0
+@@V7 seed=20261105 b=0.2 dd=on rho=1.0: want 3-cycle | PRIMARY P(want) 0.99 | raw class transposition P(want) 0.35 | scale 0.140 CZ 41 pulses 32.0
+@@V7 seed=20261105 b=1.4 dd=on rho=1.0: want transposition | PRIMARY P(want) 0.74 | raw class transposition P(want) 0.57 | scale 0.145 CZ 41 pulses 32.0
+@@V7 seed=20261105 b=0.2 dd=on rho=1.5: want 3-cycle | PRIMARY P(want) 0.99 | raw class 3-cycle P(want) 0.58 | scale 0.161 CZ 41 pulses 32.0
+@@V7 seed=20261105 b=1.4 dd=on rho=1.5: want transposition | PRIMARY P(want) 0.71 | raw class transposition P(want) 0.84 | scale 0.167 CZ 41 pulses 32.0
+@@V7 seed=20261105 b=0.2 dd=on rho=2.0: want 3-cycle | PRIMARY P(want) 1.00 | raw class 3-cycle P(want) 0.86 | scale 0.174 CZ 41 pulses 32.0
+@@V7 seed=20261105 b=1.4 dd=on rho=2.0: want transposition | PRIMARY P(want) 0.72 | raw class transposition P(want) 0.82 | scale 0.180 CZ 41 pulses 32.0
+@@V7 seed=20261105 b=0.2 dd=on rho=3.0: want 3-cycle | PRIMARY P(want) 1.00 | raw class 3-cycle P(want) 0.94 | scale 0.189 CZ 41 pulses 32.0
+@@V7 seed=20261105 b=1.4 dd=on rho=3.0: want transposition | PRIMARY P(want) 0.85 | raw class transposition P(want) 0.91 | scale 0.194 CZ 41 pulses 32.0
+@@V7 seed=20260925 b=0.2 dd=off rho=None: want 3-cycle | PRIMARY P(want) 0.81 | raw class transposition P(want) 0.05 | scale 0.154 CZ 41 pulses 0.0
+@@V7 seed=20260925 b=1.4 dd=off rho=None: want transposition | PRIMARY P(want) 0.97 | raw class transposition P(want) 0.57 | scale 0.160 CZ 41 pulses 0.0
+@@V7 seed=20260925 b=0.2 dd=on rho=1.0: want 3-cycle | PRIMARY P(want) 0.76 | raw class transposition P(want) 0.03 | scale 0.135 CZ 41 pulses 32.0
+@@V7 seed=20260925 b=1.4 dd=on rho=1.0: want transposition | PRIMARY P(want) 0.86 | raw class transposition P(want) 0.56 | scale 0.140 CZ 41 pulses 32.0
+@@V7 seed=20260925 b=0.2 dd=on rho=1.5: want 3-cycle | PRIMARY P(want) 0.91 | raw class transposition P(want) 0.29 | scale 0.159 CZ 41 pulses 32.0
+@@V7 seed=20260925 b=1.4 dd=on rho=1.5: want transposition | PRIMARY P(want) 0.84 | raw class transposition P(want) 0.86 | scale 0.165 CZ 41 pulses 32.0
+@@V7 seed=20260925 b=0.2 dd=on rho=2.0: want 3-cycle | PRIMARY P(want) 0.99 | raw class transposition P(want) 0.41 | scale 0.173 CZ 41 pulses 32.0
+@@V7 seed=20260925 b=1.4 dd=on rho=2.0: want transposition | PRIMARY P(want) 0.82 | raw class transposition P(want) 0.94 | scale 0.180 CZ 41 pulses 32.0
+@@V7 seed=20260925 b=0.2 dd=on rho=3.0: want 3-cycle | PRIMARY P(want) 0.98 | raw class 3-cycle P(want) 0.52 | scale 0.189 CZ 41 pulses 32.0
+@@V7 seed=20260925 b=1.4 dd=on rho=3.0: want transposition | PRIMARY P(want) 0.95 | raw class transposition P(want) 0.95 | scale 0.197 CZ 41 pulses 32.0
+@@V7 seed=1 b=0.2 dd=off rho=None: want 3-cycle | PRIMARY P(want) 0.99 | raw class 3-cycle P(want) 0.98 | scale 0.149 CZ 41 pulses 0.0
+@@V7 seed=1 b=1.4 dd=off rho=None: want transposition | PRIMARY P(want) 0.41 | raw class identity P(want) 0.29 | scale 0.158 CZ 41 pulses 0.0
+@@V7 seed=1 b=0.2 dd=on rho=1.0: want 3-cycle | PRIMARY P(want) 0.92 | raw class 3-cycle P(want) 0.99 | scale 0.139 CZ 41 pulses 32.0
+@@V7 seed=1 b=1.4 dd=on rho=1.0: want transposition | PRIMARY P(want) 0.43 | raw class identity P(want) 0.45 | scale 0.145 CZ 41 pulses 32.0
+@@V7 seed=1 b=0.2 dd=on rho=1.5: want 3-cycle | PRIMARY P(want) 1.00 | raw class 3-cycle P(want) 1.00 | scale 0.159 CZ 41 pulses 32.0
+@@V7 seed=1 b=1.4 dd=on rho=1.5: want transposition | PRIMARY P(want) 0.54 | raw class transposition P(want) 0.89 | scale 0.165 CZ 41 pulses 32.0
+@@V7 seed=1 b=0.2 dd=on rho=2.0: want 3-cycle | PRIMARY P(want) 1.00 | raw class 3-cycle P(want) 1.00 | scale 0.171 CZ 41 pulses 32.0
+@@V7 seed=1 b=1.4 dd=on rho=2.0: want transposition | PRIMARY P(want) 0.63 | raw class transposition P(want) 0.94 | scale 0.179 CZ 41 pulses 32.0
+@@V7 seed=1 b=0.2 dd=on rho=3.0: want 3-cycle | PRIMARY P(want) 1.00 | raw class 3-cycle P(want) 1.00 | scale 0.183 CZ 41 pulses 32.0
+@@V7 seed=1 b=1.4 dd=on rho=3.0: want transposition | PRIMARY P(want) 0.65 | raw class transposition P(want) 0.97 | scale 0.193 CZ 41 pulses 32.0
+@@TAB b=0.2 dd=off rho=None {'want': '3-cycle', 'primary': 'corrected (offsets from b_large)', 'primary_shipped_seed': 0.96, 'primary_seed_mean': 0.93, 'primary_seed_min': 0.81, 'secondary_shipped_seed': 0.85, 'secondary_seed_mean': 0.5, 'class_shipped_seed_raw': '3-cycle', 'scale_shipped_seed': 0.16}
+@@TAB b=0.2 dd=on rho=1.0 {'want': '3-cycle', 'primary': 'corrected (offsets from b_large)', 'primary_shipped_seed': 0.87, 'primary_seed_mean': 0.89, 'primary_seed_min': 0.76, 'secondary_shipped_seed': 0.93, 'secondary_seed_mean': 0.58, 'class_shipped_seed_raw': '3-cycle', 'scale_shipped_seed': 0.15}
+@@TAB b=0.2 dd=on rho=1.5 {'want': '3-cycle', 'primary': 'corrected (offsets from b_large)', 'primary_shipped_seed': 0.99, 'primary_seed_mean': 0.97, 'primary_seed_min': 0.91, 'secondary_shipped_seed': 1.0, 'secondary_seed_mean': 0.72, 'class_shipped_seed_raw': '3-cycle', 'scale_shipped_seed': 0.17}
+@@TAB b=0.2 dd=on rho=2.0 {'want': '3-cycle', 'primary': 'corrected (offsets from b_large)', 'primary_shipped_seed': 1.0, 'primary_seed_mean': 1.0, 'primary_seed_min': 0.99, 'secondary_shipped_seed': 1.0, 'secondary_seed_mean': 0.82, 'class_shipped_seed_raw': '3-cycle', 'scale_shipped_seed': 0.18}
+@@TAB b=0.2 dd=on rho=3.0 {'want': '3-cycle', 'primary': 'corrected (offsets from b_large)', 'primary_shipped_seed': 1.0, 'primary_seed_mean': 1.0, 'primary_seed_min': 0.98, 'secondary_shipped_seed': 1.0, 'secondary_seed_mean': 0.86, 'class_shipped_seed_raw': '3-cycle', 'scale_shipped_seed': 0.2}
+@@TAB b=1.4 dd=off rho=None {'want': 'transposition', 'primary': 'raw', 'primary_shipped_seed': 0.62, 'primary_seed_mean': 0.51, 'primary_seed_min': 0.29, 'secondary_shipped_seed': 0.67, 'secondary_seed_mean': 0.69, 'class_shipped_seed_raw': 'transposition', 'scale_shipped_seed': 0.17}
+@@TAB b=1.4 dd=on rho=1.0 {'want': 'transposition', 'primary': 'raw', 'primary_shipped_seed': 0.91, 'primary_seed_mean': 0.62, 'primary_seed_min': 0.45, 'secondary_shipped_seed': 0.6, 'secondary_seed_mean': 0.66, 'class_shipped_seed_raw': 'transposition', 'scale_shipped_seed': 0.16}
+@@TAB b=1.4 dd=on rho=1.5 {'want': 'transposition', 'primary': 'raw', 'primary_shipped_seed': 0.94, 'primary_seed_mean': 0.88, 'primary_seed_min': 0.84, 'secondary_shipped_seed': 0.85, 'secondary_seed_mean': 0.73, 'class_shipped_seed_raw': 'transposition', 'scale_shipped_seed': 0.18}
+@@TAB b=1.4 dd=on rho=2.0 {'want': 'transposition', 'primary': 'raw', 'primary_shipped_seed': 0.96, 'primary_seed_mean': 0.91, 'primary_seed_min': 0.82, 'secondary_shipped_seed': 0.81, 'secondary_seed_mean': 0.75, 'class_shipped_seed_raw': 'transposition', 'scale_shipped_seed': 0.2}
+@@TAB b=1.4 dd=on rho=3.0 {'want': 'transposition', 'primary': 'raw', 'primary_shipped_seed': 1.0, 'primary_seed_mean': 0.96, 'primary_seed_min': 0.91, 'secondary_shipped_seed': 0.82, 'secondary_seed_mean': 0.82, 'class_shipped_seed_raw': 'transposition', 'scale_shipped_seed': 0.21}
+done in 222 s
